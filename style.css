@@ -1245,7 +1245,8 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 /* Hero (shares the supplies-page banner look) */
 .hm-hero .hm-about-btn { background: #fff; color: var(--hm-navy); border-color: #fff; }
 .hm-hero .hm-about-btn:hover { background: var(--hm-yellow); border-color: var(--hm-yellow); color: var(--hm-navy); }
-.hm-hero.category-banner.ez-banner { min-height: clamp(480px, 42vw, 640px); }
+.hm-hero.category-banner.ez-banner { min-height: clamp(480px, 29.5vw, 567px); }
+.hm-hero .category-banner-photo { object-position: right center; }
 .hm-page .hm-hero.category-banner.ez-banner .category-lead { font-size: clamp(16px, 1.3vw, 19px); }
 
 /* Stats */

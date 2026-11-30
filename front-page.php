@@ -29,7 +29,7 @@ $why_icons = [
 <main class="category-page hm-page">
 
   <section class="category-banner ez-banner hm-hero" aria-labelledby="hero-title">
-    <img class="category-banner-photo" src="<?php echo esc_url(cc_img($hm('hm-hero.jpg'))); ?>" alt="Facility service technician installing a chemical dispenser in a commercial kitchen" width="1920" height="823" fetchpriority="high">
+    <img class="category-banner-photo" src="<?php echo esc_url(cc_img($hm('hm-hero.jpg'))); ?>" alt="Facility service technician installing a chemical dispenser in a commercial kitchen" width="1920" height="567" fetchpriority="high">
     <div class="site-container category-banner-content">
       <h1 id="hero-title">CRITICAL SUPPLIES &amp;<br>SERVICES FROM THE<br>COMPANY THAT <span class="hm-accent">PERFORMS</span></h1>
       <p class="category-lead">Chemical and construction supplies, recurring PM services &amp; chemical dispensing,<br>and the FCL-X fire suppression platform, delivered through one woman-owned,<br>certified, accountable partner. Shipping nationally.</p>
