@@ -1274,7 +1274,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .hm-offer { position: relative; overflow: hidden; background: var(--navy); height: calc(var(--pt) * 421); text-align: center; }
 .hm-offer-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hm-offer::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(13, 23, 58, .74); }
-.hm-offer > * { position: relative; z-index: 2; }
+.hm-offer h2, .hm-offer-sub { position: relative; z-index: 2; }
 .hm-offer h2 { padding-top: calc(var(--pt) * 41); font: 700 calc(var(--pt) * 37.6)/1.19 Rajdhani, Roboto, sans-serif; color: #fff; }
 .hm-offer-sub { margin-top: calc(var(--pt) * 8) !important; font: 400 calc(var(--pt) * 7.8)/1.19 Roboto, Arial, sans-serif; color: #fff; }
 .hm-offer-grid { position: absolute; left: calc(var(--pt) * 104.4); right: calc(var(--pt) * 95.3); top: calc(var(--pt) * 123.6); display: grid; grid-template-columns: repeat(3, 1fr); column-gap: calc(var(--pt) * 45.4); text-align: left; z-index: 2; }
@@ -1302,7 +1302,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .hm-why-card h3::after { content: ""; display: block; width: calc(var(--pt) * 44.6); height: calc(var(--pt) * .8); margin: calc(var(--pt) * 7) auto 0; background: var(--yellow); }
 .hm-why-card ul { margin: calc(var(--pt) * 12) 0 0 calc(var(--pt) * 15) !important; }
 .hm-why-card li { display: flex; align-items: flex-start; gap: calc(var(--pt) * 5); margin-bottom: calc(var(--pt) * 6); padding-right: calc(var(--pt) * 6); font: 400 calc(var(--pt) * 8.9)/1.15 Roboto, Arial, sans-serif; color: #6b6b6b; }
-.hm-why-card li svg { flex: none; width: calc(var(--pt) * 9); height: calc(var(--pt) * 9); margin-top: calc(var(--pt) * .5); color: var(--navy); stroke-width: 3.4; }
+.hm-why-card li svg { flex: none; width: calc(var(--pt) * 9); height: calc(var(--pt) * 9); margin-top: calc(var(--pt) * .5); color: var(--navy); stroke-width: 4.6; }
 
 /* Industries */
 .hm-ind { padding: calc(var(--pt) * 40) 0 calc(var(--pt) * 43.5); background: #f0f1f1; text-align: center; }
