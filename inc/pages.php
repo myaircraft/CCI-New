@@ -11,6 +11,7 @@ if (!defined('ABSPATH')) exit;
 const CC_CATEGORY_TEMPLATE = 'template-category.php';
 const CC_INFO_TEMPLATE = 'template-info.php';
 const CC_ENZYME_TEMPLATE = 'template-enzyme.php';
+const CC_WHO_TEMPLATE = 'template-who.php';
 
 function cc_page_kind($post) {
     $post = get_post($post);
@@ -18,7 +19,7 @@ function cc_page_kind($post) {
     if ((int) get_option('page_on_front') === $post->ID) return 'home';
     if (get_page_template_slug($post) === CC_CATEGORY_TEMPLATE) return 'category';
     if (get_page_template_slug($post) === CC_INFO_TEMPLATE) return 'info';
-    if (get_page_template_slug($post) === CC_ENZYME_TEMPLATE) return 'enzyme';
+    if (get_page_template_slug($post) === CC_ENZYME_TEMPLATE || get_page_template_slug($post) === CC_WHO_TEMPLATE) return 'enzyme';
     return null;
 }
 

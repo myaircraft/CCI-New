@@ -75,7 +75,7 @@ return [
     ],
 
     'who-we-serve' => [
-        'title' => 'Who We Serve', 'parent' => '', 'template' => 'info', 'order' => 40,
+        'title' => 'Who We Serve', 'parent' => '', 'template' => 'who', 'order' => 40,
         'content' => [
             'seo' => [
                 'title' => 'Who We Serve | Healthcare, Government, Energy & More | Competitive Choice',
@@ -84,43 +84,19 @@ return [
                 'og_description' => 'Houston-based. National reach. Industries where infrastructure cannot fail.',
                 'schema_about' => 'Industries served by Competitive Choice', 'page_type' => 'CollectionPage',
             ],
-            'banner' => ['video' => 'wp-content/themes/competitive-choice/assets/video/whoweserve.mp4', 'title' => 'Who We Serve', 'lead' => 'From Houston to all 50 states, we keep the facilities communities depend on supplied, serviced and running.', 'quote_label' => 'REQUEST A QUOTE', 'call_label' => 'CALL'],
-            'breadcrumb' => ['home' => 'Home', 'current' => 'Who We Serve'],
-            'blocks' => [
-                ['layout' => 'cards', 'id' => 'industries', 'icons' => true, 'size' => 'md', 'caps' => true, 'title' => 'Industries We Serve', 'description' => 'CCI serves industries where infrastructure cannot fail and operational discipline is non-negotiable. We ship nationally, and our certifications fit federal, state, municipal, and commercial procurement workflows.', 'items' => [
-                    ['id' => 'healthcare', 'title' => 'Healthcare', 'image' => $who('healthcare_icon.jpg'), 'description' => 'Hospitals, clinics, urgent care, long-term care, medical office buildings.'],
-                    ['id' => 'water-wastewater', 'title' => 'Water & Wastewater', 'image' => $who('water_icon.jpg'), 'description' => 'Municipal water authorities, treatment plants, pumping stations and more.'],
-                    ['id' => 'energy-utilities', 'title' => 'Energy & Utilities', 'image' => $who('energy_icon.jpg'), 'description' => 'Power generation, distribution and battery energy storage systems (BESS). FCL-X fire suppression for energy storage.'],
-                    ['id' => 'education', 'title' => 'Education', 'image' => $who('education_icon.jpg'), 'description' => 'K-12 school districts, universities and college campuses.'],
-                    ['id' => 'government', 'title' => 'Government', 'image' => $who('government_icon.jpg'), 'description' => 'GSA Schedule, capitols, city halls, courthouses, agencies, military and more.'],
-                    ['id' => 'state-municipal', 'title' => 'State & Municipal', 'image' => $who('statemunicipal_icon.jpg'), 'description' => 'State agencies, city governments, county facilities.'],
-                    ['id' => 'commercial', 'title' => 'Commercial', 'image' => $who('commercial_icon.jpg'), 'description' => 'Data centers, office, retail, industrial, and more.'],
-                    ['id' => 'correctional-facilities', 'title' => 'Correctional Facilities', 'image' => $who('correctionalinstitution_icon.jpg'), 'description' => 'Jails, prisons, transitional centers, detention centers, correctional facilities.'],
-                    ['id' => 'hospitality', 'title' => 'Hospitality', 'image' => $who('hospitality_icon.jpg'), 'description' => 'Hotels, motels, and multi-family.'],
-                ]],
-                ['layout' => 'stat', 'id' => 'footprint', 'tint' => true, 'kicker' => 'NATIONAL FOOTPRINT', 'title' => 'Houston-Based. National Reach.', 'paragraphs' => [
-                    'We ship nationally. Our Houston operations base gives us logistical reach into the Gulf Coast, Texas, and the Southwest – and through our vendor channels (Ferguson, Graybar, and direct manufacturer relationships), we deliver across all 50 states.',
-                ], 'number' => '50', 'number_label' => 'STATE FOOTPRINT'],
-                ['layout' => 'trust', 'id' => 'why-industries', 'title' => 'Why Various Industries Source Through Competitive Choice', 'paragraphs' => [
-                    'Hospitals, school districts, utilities and city governments run very different operations, yet they ask the same thing of a supplier: do what you said you would do. Competitive Choice began in Houston in 2003, selling specialty chemicals to a few customers who trusted us to get it right, and that standard has followed us into every industry we serve since.',
-                    'Our credentials make procurement easier, not harder. As a certified woman-owned business with national, state, local and federal certification, and with GSA MAS, TIPS, BuyBoard, Good Buy, Choice Partners and AbilityOne vehicles in place, we help your purchase meet competitive bidding and supplier diversity requirements without starting from scratch.',
-                    'And when an order matters, you will talk to people who know your account. A Houston warehouse, vendor channels reaching all 50 states and a team that treats your deadline as its own keep supply moving, whatever your sector.',
-                ], 'stats' => [['2003', 'Serving buyers since'], ['50', 'states reached nationwide'], ['WOSB', 'Certified woman-owned business'], ['4', 'Levels of certification: national, state, local and federal']],
-                    'image' => 'wp-content/themes/competitive-choice/assets/images/who-team.jpg', 'image_alt' => 'The Competitive Choice team outside the Houston office',
-                    'points' => ['GSA MAS, TIPS, BuyBoard, Good Buy, Choice Partners and AbilityOne contract vehicles', 'SBA WOSB / EDWOSB, DBE, MBE, SBE and WBE certified', 'Centrally located Houston warehouse', 'Hands-on team that knows your account']],
-                ['layout' => 'faq', 'id' => 'faq', 'tint' => true, 'title' => 'Who We Serve FAQs', 'description' => 'Answers to the questions buyers in each industry ask us most.', 'items' => [
-                    ['question' => 'Which industries does Competitive Choice serve?', 'answer' => 'We serve healthcare, water and wastewater, energy and utilities, education, government, state and municipal agencies, commercial properties, correctional facilities and hospitality. What these customers share is infrastructure that cannot fail and procurement rules that must be followed, and our supplies, services and contract vehicles are built around both.'],
-                    ['question' => 'Do you only serve customers near Houston?', 'answer' => 'No. We are based in Houston, TX, and our warehouse gives us strong reach into the Gulf Coast, Texas and the Southwest, but we ship nationally. Through our vendor channels, including Ferguson, Graybar and direct manufacturer relationships, we deliver to customers in all 50 states.'],
-                    ['question' => 'Can we buy through a cooperative or government contract?', 'answer' => 'Yes. We hold contract vehicles including GSA MAS, TIPS, BuyBoard, Good Buy, Choice Partners, Allied States Cooperative and AbilityOne. Which one applies depends on your organization and the product, so include your preferred contract with your request and we will confirm what can be purchased under it.'],
-                    ['question' => 'Does working with you help us meet supplier diversity goals?', 'answer' => 'It can. Competitive Choice is a certified woman-owned business, holding SBA WOSB / EDWOSB status, DBE certification in Texas, Oklahoma, Illinois and Louisiana, and MBE, SBE and WBE recognition from local agencies such as the City of Houston and the City of Austin. Our certifications page lists each one.'],
-                    ['question' => 'What can we buy from Competitive Choice?', 'answer' => 'Three things, from one team. Supplies include chemicals, janitorial and sanitation products, electrical, plumbing, HVAC, power distribution, safety and MRO items. Services include drain maintenance, odor control, air scenting, dispensing systems, logistics and procurement support and a facility call center. We also supply FCL-X lithium-ion fire suppression.'],
-                    ['question' => 'How quickly can you respond when something is urgent?', 'answer' => 'Our centrally located Houston warehouse and hands-on team are set up to respond to urgent maintenance and project needs. Availability and delivery timing depend on the item and your location, so we confirm them in writing with your quote rather than promise a number up front.'],
-                    ['question' => 'We are a federal or military buyer. How do you support us?', 'answer' => 'Our GSA MAS contract (47QSEA20D005G) and AbilityOne participation let federal buyers source supplies through established channels. Tell us about any TAA, small business or set-aside requirements on your acquisition and we will confirm which items and vehicles fit.'],
-                    ['question' => 'I do not see my industry listed. Can you still help?', 'answer' => 'Very likely. Many of our customers sit between categories, such as a hospital that is also a campus or a plant that is also a public utility. Describe your facility and what you need, and our team will tell you honestly whether and how we can support it.'],
-                    ['question' => 'How do I request a quote?', 'answer' => 'Use the Contact page or call our team. Send the products or services you need, quantities, delivery location and any contract vehicle you buy through. You will receive a clear quotation with availability and delivery timing confirmed before you commit.'],
-                ]],
-            ],
-            'related' => ['title' => 'More from Competitive Choice', 'links' => [['label' => 'Supplies', 'link' => 'link:products'], ['label' => 'Services', 'link' => 'link:services'], ['label' => 'Contact Our Team', 'link' => 'link:contact']]],
+            'banner' => ['image' => 'wp-content/themes/competitive-choice/assets/images/ws-hero.jpg', 'image_alt' => 'A team of healthcare professionals smiling together', 'title' => 'Our Reach and Impact', 'lead' => 'Who benefits from our services'],
+            'industries' => ['title' => 'INDUSTRIES WE SERVE', 'description' => 'CCI serves industries where infrastructure cannot fail and operational discipline is non-negotiable. We ship nationally, and our certifications fit federal, state, municipal, and commercial procurement workflows.', 'items' => [
+                ['id' => 'healthcare', 'title' => 'HEALTHCARE', 'icon' => 'healthcare', 'w' => 37.33, 'text' => 'Hospitals, clinics, urgent care, long-term care, medical office buildings.'],
+                ['id' => 'water-wastewater', 'title' => 'WATER & WASTEWATER', 'icon' => 'water', 'w' => 30, 'text' => 'Municipal water authorities, treatment plants, pumping stations and more.'],
+                ['id' => 'energy-utilities', 'title' => 'ENERGY & UTILITIES', 'icon' => 'energy', 'w' => 27, 'text' => 'Power generation, distribution, BESS. FCL-X fire suppression for energy storage.'],
+                ['id' => 'education', 'title' => 'EDUCATION', 'icon' => 'education', 'w' => 51.67, 'text' => 'K-12 ISDs, universities, college campuses'],
+                ['id' => 'government', 'title' => 'GOVERNMENT', 'icon' => 'government', 'w' => 42, 'text' => 'GSA Schedule, capital, city halls, courthouse, agencies, military, and more'],
+                ['id' => 'state-municipal', 'title' => 'STATE & MUNICIPAL', 'icon' => 'state', 'w' => 34.67, 'text' => 'State agencies, city governments, county facilities.'],
+                ['id' => 'commercial', 'title' => 'COMMERCIAL', 'icon' => 'commercial', 'w' => 37, 'text' => 'Data centers, office, retail, industrial, and more'],
+                ['id' => 'correctional-facilities', 'title' => 'CORRECTIONAL FACILITIES', 'icon' => 'correctional', 'w' => 33.17, 'text' => 'Jails, prisons, transitional centers, detention centers, corrections facilities'],
+                ['id' => 'hospitality', 'title' => 'HOSPITALITY', 'icon' => 'hospitality', 'w' => 40.67, 'text' => 'Hotels, motels, and multi-family.'],
+            ]],
+            'footprint' => ['label' => 'NATIONAL FOOTPRINT', 'title' => 'Houston-based. National reach.', 'text' => 'We ship nationally. Our Houston operations base gives us logistical reach into the Gulf Coast, Texas, and the Southwest, and through our vendor channels (Ferguson, Graybar, and direct manufacturer relationships), we deliver across all 50 states.', 'number' => '50', 'number_label' => 'STATE FOOTPRINT'],
         ],
     ],
 ];
