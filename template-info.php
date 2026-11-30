@@ -10,7 +10,7 @@ get_header();
 $title = cc_page('banner.title') ?: get_the_title();
 $ez_banner = cc_page('banner.style') === 'ez';
 ?>
-<main class="category-page info-page">
+<main class="category-page info-page<?php echo get_post_field('post_name', get_queried_object_id()) === 'contact-us' ? ' is-contact' : ''; ?>">
 
   <section class="category-banner<?php echo $ez_banner ? ' ez-banner' : ''; ?><?php echo !$ez_banner && cc_page_has('banner.zoom') ? ' is-zoom' : ''; ?><?php echo !$ez_banner && cc_page('banner.zoom') === 'fit' ? ' is-fit' : ''; ?><?php echo cc_page_has('banner.plain') ? ' is-plain' : ''; ?>"<?php echo cc_page('banner.zoom') === 'tight' ? ' style="--zs:1.2;--ze:1.38"' : (cc_page('banner.zoom') === 'fit' ? ' style="--zs:1;--ze:1.32"' : ''); ?> aria-labelledby="category-title">
     <?php if (cc_page_has('banner.video')) : ?><video class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.video'))); ?>" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
