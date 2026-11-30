@@ -1551,3 +1551,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
   .fx-ind { height: auto; padding: 40px 16px 44px; } .fx-ind h2 { font-size: 26px; } .fx-ind-grid { width: 100%; grid-template-columns: repeat(2, 1fr); row-gap: 24px; margin-top: 24px !important; } .fx-ind-grid img { height: 44px; } .fx-ind-grid span { font-size: 14px; }
   .fx-products { padding: 40px 16px; } .fx-prod-grid { width: 100%; grid-template-columns: 1fr; gap: 18px; max-width: 460px; } .fx-prod { height: auto; padding: 18px; } .fx-prod h3 { font-size: 18px; } .fx-prod img { width: 100%; } .fx-prod p { font-size: 15px; line-height: 1.45; } .fx-prod .fx-btn { margin-top: 18px; width: 140px; }
 }
+
+/* Related-page links on every page use the brand navy, not the light blue */
+.category-related-links a, .category-related-links a:hover, .category-related-links a:focus-visible { color: #0D173A; }
+.category-related-links svg { color: inherit; }
