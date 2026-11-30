@@ -12,6 +12,7 @@ const CC_CATEGORY_TEMPLATE = 'template-category.php';
 const CC_INFO_TEMPLATE = 'template-info.php';
 const CC_ENZYME_TEMPLATE = 'template-enzyme.php';
 const CC_WHO_TEMPLATE = 'template-who.php';
+const CC_LEAD_TEMPLATE = 'template-leadership.php';
 
 function cc_page_kind($post) {
     $post = get_post($post);
@@ -19,7 +20,7 @@ function cc_page_kind($post) {
     if ((int) get_option('page_on_front') === $post->ID) return 'home';
     if (get_page_template_slug($post) === CC_CATEGORY_TEMPLATE) return 'category';
     if (get_page_template_slug($post) === CC_INFO_TEMPLATE) return 'info';
-    if (get_page_template_slug($post) === CC_ENZYME_TEMPLATE || get_page_template_slug($post) === CC_WHO_TEMPLATE) return 'enzyme';
+    if (in_array(get_page_template_slug($post), [CC_ENZYME_TEMPLATE, CC_WHO_TEMPLATE, CC_LEAD_TEMPLATE], true)) return 'enzyme';
     return null;
 }
 

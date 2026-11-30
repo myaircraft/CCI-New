@@ -7,6 +7,7 @@
 if (!defined('ABSPATH')) exit;
 
 $img = fn($file) => 'wp-content/themes/competitive-choice/assets/images/about/' . $file;
+$ld = fn($file) => 'wp-content/themes/competitive-choice/assets/images/' . $file;
 $crumb = fn($current) => ['home' => 'Home', 'parent' => 'About Us', 'parent_link' => 'link:about', 'current' => $current];
 $about_links = [['About Us', '/about-us/'], ['Community & Culture', '/about-us/community-culture/'], ['Certifications', '/about-us/certifications/'], ['Leadership & Team', '/about-us/leadership-team/'], ['Co-Ops & Schedules', '/about-us/co-ops-schedules/'], ['Past Performances', '/about-us/past-performances/']];
 $about_slugs = ['about-us', 'community-culture', 'certifications', 'leadership-team', 'co-ops-schedules', 'past-performances'];
@@ -131,7 +132,7 @@ return [
     ],
 
     'leadership-team' => [
-        'title' => 'Leadership & Team', 'parent' => 'about-us', 'template' => 'info', 'order' => 54,
+        'title' => 'Leadership & Team', 'parent' => 'about-us', 'template' => 'leadership', 'order' => 54,
         'content' => [
             'seo' => [
                 'title' => 'Leadership & Team | Aundrea Young, President & CEO | Competitive Choice',
@@ -140,40 +141,30 @@ return [
                 'og_description' => 'Decades of expertise, operational discipline and a focus on the right customers.',
                 'schema_about' => 'Leadership and team of Competitive Choice', 'page_type' => 'AboutPage',
             ],
-            'banner' => ['zoom' => 'fit', 'kicker' => 'ABOUT US', 'title' => 'Leadership & Team', 'tagline' => "Your Best Choice\nYour Competitive Choice", 'lead' => 'Decades of expertise, deep operational discipline and a focus on the right customers.', 'image' => $img('team-header.jpg')],
-            'breadcrumb' => $crumb('Leadership & Team'),
-            'blocks' => [
-                ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
-                    'Our team is as diverse as the products we supply. In critical infrastructure supply, experience and discipline matter, and so does working with the right customers. Meet the President & CEO and the team that drives Competitive Choice forward.',
-                ]],
-                ['layout' => 'split', 'id' => 'ceo', 'person' => true, 'kicker' => 'President & CEO', 'title' => 'Aundrea Young', 'paragraphs' => [
-                    'Under Aundrea Young’s leadership, Competitive Choice has grown into a respected supplier of facility maintenance and construction products, serving water, energy, healthcare and education customers.',
-                    'Her vision puts innovation, customer success and inclusive growth first, so the company can meet today’s challenges and help shape the infrastructure of tomorrow.',
-                    'Aundrea holds a dual degree in Communication and Construction Management and an Executive MBA from the University of Houston C.T. Bauer College of Business. She is also a proud alumna of the Harvard Business School Owner/President Management (OPM) program, which further deepened her leadership and strategic insight.',
-                ], 'image' => $img('team-aundrea.png'), 'image_alt' => 'Aundrea Young, President & CEO'],
-                ['layout' => 'centered', 'id' => 'leaders', 'tint' => true, 'kicker' => 'OUR LEADERSHIP TEAM', 'title' => 'The leaders driving our business forward', 'paragraphs' => []],
-                ['layout' => 'split', 'id' => 'casey', 'person' => true, 'tint' => true, 'kicker' => 'VICE PRESIDENT OF SALES', 'title' => 'Casey Williams', 'paragraphs' => [
-                    'As Vice President of Sales, Casey has played a major role in the company’s growth. He leads strategic growth initiatives for our national accounts.',
-                    'His leadership style is defined by a commitment to quality and a results-driven focus. By fostering a collaborative, high-performance sales team, he ensures the organization consistently meets and exceeds its revenue targets, and his ability to motivate and inspire has built a cohesive, dynamic sales force dedicated to collective success.',
-                    'His education at Trevecca Nazarene University gave him a strong foundation in business principles and management practices. An ambitious individual with a thirst for knowledge, he has honed his skills through years of hands-on sales experience, combining theory with practical expertise.',
-                ], 'image' => $img('team-casey.png'), 'image_alt' => 'Casey Williams, Vice President of Sales'],
-                ['layout' => 'split', 'id' => 'jillian', 'person' => true, 'tint' => true, 'reverse' => true, 'kicker' => 'DIRECTOR OF OPERATIONS', 'title' => 'Jillian Williams', 'paragraphs' => [
-                    'As Director of Operations, Jillian brings a unique blend of operations, marketing and customer service expertise, along with extensive sales knowledge. Her role goes beyond understanding client needs: she proactively develops and sources new products that align perfectly with them.',
-                    'A dedicated leader, Jillian holds a degree in Marketing and is always seeking opportunities to grow and learn, committed to exploring the paths that lead to personal and professional success.',
-                ], 'image' => $img('team-jillian.png'), 'image_alt' => 'Jillian Williams, Director of Operations'],
-                                ['layout' => 'video', 'id' => 'film', 'tint' => true, 'video' => 'wp-content/themes/competitive-choice/assets/video/cci-cartoon.mp4', 'video_label' => 'The Competitive Choice story, animated'],
-                ['layout' => 'article', 'id' => 'story', 'kicker' => 'OUR STORY', 'title' => 'From specialty chemicals to your one-stop shop', 'paragraphs' => [
-                    'In 2003, our small business started with one focus: selling specialty chemicals that catered to specific industry needs. With a clear vision and a passion for providing high-quality solutions, we began building relationships with customers who valued our expertise and trusted our products. That work became the foundation for everything we offer today.',
-                    'As our reputation grew, so did the demands of our customers. They sought our advice and support not only for specialty chemicals but for a broader range of construction and facility maintenance supplies and equipment. Recognizing the opportunity to serve them more comprehensively, we broadened our product portfolio.',
-                    'Over the years, we diligently studied the market, identified emerging trends and built partnerships to source a wide range of construction and facility maintenance supplies and equipment. From tools and safety gear to HVAC systems, electrical components and plumbing fixtures, we curated a selection that catered to the diverse needs of our customers.',
-                    'Our move from specialty chemical supplier to full-range provider was driven by a deep understanding of our customers’ evolving requirements. We invested in our team’s knowledge and expertise, so we would have the technical know-how to support them in their construction and maintenance endeavors.',
-                    'Today, we take immense pride in being our customers’ trusted one-stop shop for construction and facility maintenance. They appreciate the convenience of a comprehensive range of high-quality products under one roof, backed by our expertise and customer service.',
-                    'We remain grateful to the customers who have trusted us since 2003 as a small business selling specialty chemicals. Their loyalty has driven our growth, and we look forward to serving them well.',
-                    '{{At Competitive Choice, we are committed to building lasting partnerships and providing the highest quality products to ensure the success of our customers’ construction projects and facility maintenance operations. With every order fulfilled and every problem solved, we take pride in contributing to their achievements.}}',
-                    'As we look to the future, we are excited about the opportunities ahead. We will keep adapting our product range to meet the changing demands of the construction and facility maintenance industries. With a **customer-centric approach**, we are confident that we will not only meet but exceed our customers’ expectations, helping them build and maintain the structures and spaces that shape our world.',
-                ]],
-            ],
-            'related' => $related('leadership-team'),
+            'banner' => ['image' => $img('team-header.jpg'), 'image_alt' => 'The Competitive Choice team gathered in front of the company van and office', 'title' => 'Our Products Are As<br>Diverse As Our People', 'lead' => 'Your Best Choice. Your Competitive Choice.'],
+            'intro' => ['title' => 'LEADERSHIP', 'description' => 'In the world of critical infrastructure supply, our team applies decades of expertise, deep operational discipline, and a focus on the right customers. Meet our President & CEO and the team that drives Competitive Choice forward.'],
+            'ceo' => ['label' => 'PRESIDENT & CEO', 'name' => 'AUNDREA YOUNG', 'image' => $ld('ld-ceo.jpg'), 'image_alt' => 'Aundrea Young, President and CEO', 'paragraphs' => [
+                'Under the strategic leadership of President and CEO Aundrea Young, Competitive Choice has grown into a market leader in facility maintenance, construction supply, and infrastructure resilience, specifically serving critical infrastructure sectors such as water, energy, healthcare, and education.',
+                'Her visionary approach prioritizes innovation, customer success, and inclusive growth, ensuring the company not only meets today’s complex challenges but leads in shaping the infrastructure of tomorrow.',
+                'Education: Dual degree in Communication and Construction Management; Executive MBA from University of Houston C.T. Bauer; Harvard Business School OPM alumna.',
+            ]],
+            'leaders' => ['label' => 'LEADERSHIP TEAM', 'title' => 'The leaders driving our business forward.', 'items' => [
+                ['name' => 'CASEY WILLIAMS', 'role' => 'VP of Sales - Strategic Growth', 'image' => $ld('ld-casey.jpg'), 'image_alt' => 'Casey Williams, VP of Sales', 'paragraphs' => [
+                    'As Vice President of Sales, he leads strategic growth and business development for national accounts, building a high-performing team focused on results and long-term success.',
+                    'A Trevecca University graduate, he combines a strong business foundation with hands-on sales experience to drive sustainable growth.']],
+                ['name' => 'JILLIAN WILLIAMS', 'role' => 'Director of Operations', 'image' => $ld('ld-jillian.jpg'), 'image_alt' => 'Jillian Williams, Director of Operations', 'paragraphs' => [
+                    'As Director of Operations, Jillian combines expertise in operations, marketing, customer service, and sales to understand client needs and source the right solutions.',
+                    'With a degree in Marketing, she brings a growth mindset and strong commitment to both customer and organizational success.']],
+            ]],
+            'team' => ['label' => 'SOLUTIONS TEAM', 'title' => 'Your partners across every interaction.', 'items' => [
+                ['name' => 'AMANDA', 'role' => 'Senior Graphic Designer & Brand Manager', 'image' => $ld('ld-amanda.jpg')],
+                ['name' => 'AMY', 'role' => 'Supply Chain Manager & Government Compliance', 'image' => $ld('ld-amy.jpg')],
+                ['name' => 'ANDRE', 'role' => 'Marketing Manager & Sales Representative', 'image' => $ld('ld-andre.jpg')],
+                ['name' => 'DEBRA', 'role' => 'AP/AR Clerk', 'image' => $ld('ld-debra.jpg')],
+                ['name' => 'UGO', 'role' => 'Full Stack Developer & NetSuite Engineer', 'image' => $ld('ld-ugo.jpg')],
+                ['name' => 'MIGUEL', 'role' => 'Warehouse Manager', 'image' => $ld('ld-miguel.jpg')],
+            ]],
+            'story' => ['title' => 'OUR STORY', 'video' => 'wp-content/themes/competitive-choice/assets/video/cci-cartoon.mp4', 'video_label' => 'The Competitive Choice story, animated'],
         ],
     ],
 
