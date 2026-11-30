@@ -14,8 +14,8 @@ return [
                 'og_description' => 'A nimble logistics and procurement partner for organizations that support critical infrastructure. Tell us what you need.',
                 'schema_about' => 'Logistics, warehousing and procurement services',
             ],
-            'banner' => ['image' => 'svc-logistics-banner-v4.jpg', 'title' => 'Logistics & Procurement Services',
-                'lead' => 'When a part, a pump or a pallet of supplies arrives late, the whole operation feels it. We make sure it does not, with a hands-on team and a centrally located Houston warehouse.'],
+            'banner' => ['image' => 'svc-logistics-banner-v4.jpg', 'style' => 'ez', 'title' => 'Logistics & Procurement<br>Services',
+                'lead' => 'When a part, a pump or a pallet of supplies arrives late,<br>the whole operation feels it. We make sure it does not, with<br>a hands-on team and a centrally located Houston warehouse.'],
             'overview' => [
                 'title' => 'A trusted logistics and procurement partner for critical infrastructure',
                 'paragraphs' => [
@@ -87,8 +87,8 @@ return [
                 'og_description' => 'Responsive scheduling and delivery coordination for MEP and general contractors. Tell us about your project.',
                 'schema_about' => 'Construction program management and scheduling services',
             ],
-            'banner' => ['image' => 'svc-program-banner-v4.jpg', 'title' => 'Program Scheduling & Management',
-                'lead' => 'Personalized scheduling and delivery coordination that keeps MEP (mechanical, electrical and plumbing) and general contractor teams on time.'],
+            'banner' => ['image' => 'svc-program-banner-v4.jpg', 'style' => 'ez', 'title' => 'Program Scheduling<br>& Management',
+                'lead' => 'Personalized scheduling and delivery coordination that<br>keeps MEP (mechanical, electrical and plumbing) and<br>general contractor teams on time.'],
             'overview' => [
                 'title' => 'Programs and scheduling built around your construction milestones',
                 'paragraphs' => [
@@ -159,7 +159,7 @@ return [
                 'og_description' => 'Preventive, eco-conscious drain maintenance for healthcare, education, government and food service.',
                 'schema_about' => 'Drain care and wastewater maintenance services',
             ],
-            'banner' => ['image' => 'svc-drain-banner-v4.jpg', 'style' => 'ez', 'title' => 'Drain Maintenance Services',
+            'banner' => ['image' => 'svc-drain-banner-v4.jpg', 'style' => 'ez', 'title' => 'Drain Maintenance<br>Services',
                 'lead' => 'Preventive, eco-conscious drain care that keeps<br>systems clean, free-flowing and compliant.'],
             'overview' => [
                 'title' => 'Total Drain Care that protects your facility',
@@ -232,8 +232,8 @@ return [
                 'og_description' => 'Create a signature scent experience in lobbies, restrooms and breakrooms with turnkey installation and service.',
                 'schema_about' => 'Commercial air scenting services',
             ],
-            'banner' => ['image' => 'svc-scenting-banner-v4.jpg', 'title' => 'Air Scenting Services That Enhance Your Facility',
-                'lead' => 'Advanced air scenting that supports health, comfort and brand experience, with turnkey installation and service.'],
+            'banner' => ['image' => 'svc-scenting-banner-v4.jpg', 'style' => 'ez', 'title' => 'Air Scenting Services That<br>Enhance Your Facility',
+                'lead' => 'Advanced air scenting that supports health, comfort and<br>brand experience, with turnkey installation and service.'],
             'overview' => [
                 'title' => 'Air scenting that elevates the atmosphere of your facility',
                 'paragraphs' => [
@@ -304,8 +304,8 @@ return [
                 'og_description' => 'Eliminate odors at the source in the most challenging environments. Tell us where you need it.',
                 'schema_about' => 'Odor control solutions for institutional and industrial facilities',
             ],
-            'banner' => ['image' => 'svc-odor-banner-v4.jpg', 'title' => 'Odor Control Services',
-                'lead' => 'Eliminate odors at the source in schools, treatment plants, healthcare centers and commercial buildings.'],
+            'banner' => ['image' => 'svc-odor-banner-v4.jpg', 'style' => 'ez', 'title' => 'Odor Control<br>Services',
+                'lead' => 'Eliminate odors at the source in schools, treatment plants,<br>healthcare centers and commercial buildings.'],
             'overview' => [
                 'title' => 'Odor control that protects hygiene, safety and reputation',
                 'paragraphs' => [
@@ -377,8 +377,8 @@ return [
                 'og_description' => 'Streamlined service ticket management for facility managers, with real-time visibility and reporting.',
                 'schema_about' => 'Facility work order call center services',
             ],
-            'banner' => ['image' => 'svc-callcenter-banner-v4.jpg', 'title' => 'Work Order Request and Call Center Service',
-                'lead' => 'A dedicated call center that takes in, tracks and follows up on facility work orders so your staff can focus on core work.'],
+            'banner' => ['image' => 'svc-callcenter-banner-v4.jpg', 'style' => 'ez', 'title' => 'Work Order Request and<br>Call Center Service',
+                'lead' => 'A dedicated call center that takes in, tracks and follows up<br>on facility work orders so your staff can focus on core work.'],
             'overview' => [
                 'title' => 'A central hub for facility service requests',
                 'paragraphs' => [
@@ -456,8 +456,8 @@ return [
                 'og_description' => 'Reliable, compliant chemical supply for facilities, with the right products at the right time.',
                 'schema_about' => 'Facility chemical supply program',
             ],
-            'banner' => ['image' => 'svc-chemical-banner-v4.jpg', 'title' => 'Chemical Supply Program',
-                'lead' => 'The right products, the right quantities and the right paperwork, delivered on a schedule so your teams never run short.'],
+            'banner' => ['image' => 'svc-chemical-banner-v4.jpg', 'style' => 'ez', 'title' => 'Chemical Supply<br>Program',
+                'lead' => 'The right products, the right quantities and the right<br>paperwork, delivered on a schedule so your teams<br>never run short.'],
             'overview' => [
                 'title' => 'Dependable chemical supply, without the guesswork',
                 'paragraphs' => [
@@ -529,8 +529,8 @@ return [
                 'og_description' => 'Accurate dosing, safer handling and less waste with professionally installed dispensing systems.',
                 'schema_about' => 'Chemical dispensing system installation and service',
             ],
-            'banner' => ['image' => 'svc-dispensing-banner-v4.jpg', 'title' => 'Dispensing Systems That Dose It Right',
-                'lead' => 'Accurate dilution, safer handling and less waste, installed, calibrated and supported by our team.'],
+            'banner' => ['image' => 'svc-dispensing-banner-v4.jpg', 'style' => 'ez', 'title' => 'Dispensing Systems<br>That Dose It Right',
+                'lead' => 'Accurate dilution, safer handling and less waste,<br>installed, calibrated and supported by our team.'],
             'overview' => [
                 'title' => 'Precise dosing that protects your people and your budget',
                 'paragraphs' => [
