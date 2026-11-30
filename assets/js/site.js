@@ -45,6 +45,21 @@
       });
     }
 
+    // Compact dropdowns (About, Who We Serve) take the same height as the tallest Supplies / Services dropdown.
+    function matchHeights() {
+      var h = 0;
+      panels.forEach(function (p) {
+        if (p.classList.contains('is-compact')) return;
+        var was = p.hidden; p.style.visibility = 'hidden'; p.hidden = false;
+        h = Math.max(h, p.offsetHeight);
+        p.hidden = was; p.style.visibility = '';
+      });
+      if (h) panels.forEach(function (p) { if (p.classList.contains('is-compact')) p.style.height = h + 'px'; });
+    }
+    matchHeights();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(matchHeights);
+    window.addEventListener('resize', matchHeights);
+
     controls.forEach(function (c) {
       var id = c.getAttribute('data-menu');
       c.addEventListener('mouseenter', function () { setActive(id); });
