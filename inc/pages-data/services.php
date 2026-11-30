@@ -181,12 +181,12 @@ return [
                 ],
             ],
             'equipment' => [
-                'title' => 'What our {{Total Drain Care services}} include', 'description' => 'Preventive programs tailored to the way your facility runs.',
+                'title' => 'What our {{Total Drain Care services}} include', 'description' => 'Preventive programs tailored to the way your facility runs.', 'layout' => 'photo',
                 'items' => [
-                    ['title' => 'Biological Treatments', 'icon' => '', 'image' => '', 'description' => 'Environmentally safe, plumbing-friendly treatments that break down fats, oils, grease and organic matter.', 'items' => []],
-                    ['title' => 'Pest Prevention', 'icon' => '', 'image' => '', 'description' => 'Targets the drain buildup where fruit flies and other pests breed, removing the problem at the source.', 'items' => []],
-                    ['title' => 'Healthcare Drain Care', 'icon' => '', 'image' => '', 'description' => 'Support for infection control in dialysis centers and healthcare facilities by reducing odor-causing bacteria and backups.', 'items' => []],
-                    ['title' => 'Scheduled Service', 'icon' => '', 'image' => '', 'description' => 'Customized service plans with expert support so your team can stay focused on its work.', 'items' => []],
+                    ['title' => 'Biological Treatments', 'icon' => '', 'image' => 'wp-content/themes/competitive-choice/assets/images/drainsvc/card1.jpg', 'description' => 'Environmentally safe, plumbing-friendly treatments that break down fats, oils, grease and organic matter.', 'items' => []],
+                    ['title' => 'Pest Prevention', 'icon' => '', 'image' => 'wp-content/themes/competitive-choice/assets/images/drainsvc/card2.jpg', 'description' => 'Targets the drain buildup where fruit flies and other pests breed, removing the problem at the source.', 'items' => []],
+                    ['title' => 'Healthcare Drain Care', 'icon' => '', 'image' => 'wp-content/themes/competitive-choice/assets/images/drainsvc/card3.jpg', 'description' => 'Support for infection control in dialysis centers and healthcare facilities by reducing odor-causing bacteria and backups.', 'items' => []],
+                    ['title' => 'Scheduled Service', 'icon' => '', 'image' => 'wp-content/themes/competitive-choice/assets/images/drainsvc/card4.jpg', 'description' => 'Customized service plans with expert support so your team can stay focused on its work.', 'items' => []],
                 ],
             ],
             'applications' => [
