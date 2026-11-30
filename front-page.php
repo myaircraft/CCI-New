@@ -7,7 +7,7 @@ get_header();
 $GLOBALS['cc_hide_final_cta'] = true; // the closing band below replaces the footer call-to-action on this page
 $hm = fn($f) => 'wp-content/themes/competitive-choice/assets/images/' . $f;
 $stats = [['23', 'YEARS'], ['24/7', 'RESPONSE'], ['9', 'COOPERATIVES'], ['42', 'CONTRACTS'], ['100%', 'WOMAN-OWNED'], ['GSA MAS', 'CONTRACT HOLDER']];
-$certs = [['about/combined_sba.png', 'SBA WOSB and EDWOSB certified'], ['about/wbenc2.png', 'WBENC Women\'s Business Enterprise'], ['about/minority2.png', 'HMSDC minority supplier certified'], ['about/sctrca_2026.png', 'SCTRCA certified'], ['about/nctrca_2026.png', 'NCTRCA certified']];
+$certs = [['hm-cert-sbe.png', 'Small Business Enterprise certified'], ['hm-cert-houston.png', 'City of Houston certified'], ['hm-cert-women.png', 'Women Owned certified'], ['hm-cert-sctrca.png', 'SCTRCA certified'], ['hm-cert-nctrca.png', 'NCTRCA certified']];
 $offer = [
     ['title' => 'SUPPLIES', 'icon' => 'Package Units & HVAC', 'image' => 'home-chemical-supplies.jpg', 'alt' => 'Specialty chemical jugs, drums and facility maintenance products on a warehouse floor', 'text' => 'Specialty chemicals, facility maintenance products, and project-specific MEP materials, selected for performance, continuity, and value.', 'link' => cc_url('products')],
     ['title' => 'SERVICES', 'icon' => 'Equipment Maintenance', 'image' => 'enzyme/band.jpg', 'alt' => 'Technician applying a drain maintenance treatment with a pump sprayer on a commercial kitchen floor drain', 'text' => 'Scheduled drain maintenance, odor control, air scenting, call center, and many more services that help facilities stay ahead of disruption.', 'link' => cc_url('services'), 'pos' => '78% center'],
@@ -44,14 +44,14 @@ $why_icons = [
     <?php foreach ($stats as $s) : ?><li><strong><?php echo esc_html($s[0]); ?></strong><span><?php echo esc_html($s[1]); ?></span></li><?php endforeach; ?>
   </ul></div></section>
 
-  <section class="hm-intro" aria-labelledby="hm-intro-title"><div class="site-container hm-intro-grid">
+  <section class="hm-intro" aria-labelledby="hm-intro-title"><div class="hm-intro-grid">
     <div class="hm-intro-copy">
       <h2 id="hm-intro-title" class="hm-h2">YOUR BEST CHOICE.<br>YOUR COMPETITIVE CHOICE.</h2>
       <p>Competitive Choice Inc. supports critical infrastructure through specialty distribution, essential supply-chain delivery, and recurring facility services. We provide specialty chemicals, electrical components, preventive maintenance products, construction supplies, and fire-suppression solutions that help operators maintain safety, compliance, and operational continuity. Serving vital sectors, including water, energy, healthcare, education, and disaster response, we combine national capabilities with responsive, personalized service.</p>
       <blockquote class="hm-quote"><?php cc_page_e('face.text'); ?></blockquote>
-      <ul class="hm-certs" aria-label="Certifications"><?php foreach ($certs as $c) : ?><li><img src="<?php echo esc_url(cc_img($hm($c[0]))); ?>" alt="<?php echo esc_attr($c[1]); ?>" height="56" loading="lazy" decoding="async"></li><?php endforeach; ?></ul>
+      <ul class="hm-certs" aria-label="Certifications"><?php foreach ($certs as $c) : ?><li><img src="<?php echo esc_url(cc_img($hm($c[0]))); ?>" alt="<?php echo esc_attr($c[1]); ?>" loading="lazy" decoding="async"></li><?php endforeach; ?></ul>
     </div>
-    <figure class="hm-intro-photo"><img src="<?php echo esc_url(cc_img($hm('hm-intro.jpg'))); ?>" alt="A woman in a navy polo and a man in a hard hat and safety vest reviewing a tablet in a warehouse" width="1200" height="900" loading="lazy" decoding="async"></figure>
+    <figure class="hm-intro-photo"><img src="<?php echo esc_url(cc_img($hm('hm-intro.jpg'))); ?>" alt="A woman in a navy polo and a man in a hard hat and safety vest reviewing a tablet in a warehouse" width="1138" height="716" loading="lazy" decoding="async"></figure>
   </div></section>
 
   <section class="hm-offer" aria-labelledby="hm-offer-title"><div class="site-container">
