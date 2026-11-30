@@ -1520,11 +1520,11 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .fx-steps li:nth-child(1) .fx-step-top img { left: calc(var(--pt) * 33.7); }
 .fx-steps li:nth-child(2) .fx-step-top img { left: calc(var(--pt) * 44.6); }
 .fx-steps li:nth-child(3) .fx-step-top img { left: calc(var(--pt) * 40.3); }
-.fx-steps h3 { position: absolute; top: calc(var(--pt) * 159.9); white-space: nowrap; font: 700 calc(var(--pt) * 11.9)/1.19 Roboto, Arial, sans-serif; color: #fff; }
+.fx-steps h3 { position: absolute; top: calc(var(--pt) * 160.3); white-space: nowrap; font: 700 calc(var(--pt) * 11.3)/1.19 Roboto, Arial, sans-serif; color: #fff; }
 .fx-steps li:nth-child(1) h3 { left: calc(var(--pt) * 2.8); }
 .fx-steps li:nth-child(2) h3 { left: calc(var(--pt) * 2.2); }
 .fx-steps li:nth-child(3) h3 { left: calc(var(--pt) * 9.1); }
-.fx-steps p { position: absolute; top: calc(var(--pt) * 180.5); width: calc(var(--pt) * 142); font: 400 calc(var(--pt) * 9.05)/1.19 Roboto, Arial, sans-serif; color: #fff; }
+.fx-steps p { position: absolute; top: calc(var(--pt) * 185); width: calc(var(--pt) * 142); font: 400 calc(var(--pt) * 9.05)/1.19 Roboto, Arial, sans-serif; color: #fff; }
 .fx-steps li:nth-child(1) p { left: calc(var(--pt) * 2.8); }
 .fx-steps li:nth-child(2) p { left: calc(var(--pt) * 2.2); }
 .fx-steps li:nth-child(3) p { left: calc(var(--pt) * 9.1); }
