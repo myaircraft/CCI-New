@@ -1589,3 +1589,8 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 
 /* Footer social icons in the brand navy */
 .footer-socials a, .footer-socials a:hover, .footer-socials a:focus-visible { color: #0D173A; }
+
+/* Tagline line in the shared header banner (About Us pages) */
+.category-page .category-banner.ez-banner .ez-banner-tagline { margin: 1.1rem 0 0; text-align: left; color: #fff; font: 700 clamp(20px, 1.9vw, 26px)/1.3 Rajdhani, Roboto, sans-serif; letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; }
+.category-page .category-banner.ez-banner .ez-banner-tagline + .category-lead { margin-top: 1rem; }
+@media (max-width: 900px) { .category-page .category-banner.ez-banner .ez-banner-tagline { white-space: normal; } }

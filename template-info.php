@@ -8,17 +8,18 @@
  */
 get_header();
 $title = cc_page('banner.title') ?: get_the_title();
+$ez_banner = cc_page('banner.style') === 'ez';
 ?>
 <main class="category-page info-page">
 
-  <section class="category-banner<?php echo cc_page_has('banner.zoom') ? ' is-zoom' : ''; ?><?php echo cc_page('banner.zoom') === 'fit' ? ' is-fit' : ''; ?><?php echo cc_page_has('banner.plain') ? ' is-plain' : ''; ?>"<?php echo cc_page('banner.zoom') === 'tight' ? ' style="--zs:1.2;--ze:1.38"' : (cc_page('banner.zoom') === 'fit' ? ' style="--zs:1;--ze:1.32"' : ''); ?> aria-labelledby="category-title">
+  <section class="category-banner<?php echo $ez_banner ? ' ez-banner' : ''; ?><?php echo !$ez_banner && cc_page_has('banner.zoom') ? ' is-zoom' : ''; ?><?php echo !$ez_banner && cc_page('banner.zoom') === 'fit' ? ' is-fit' : ''; ?><?php echo cc_page_has('banner.plain') ? ' is-plain' : ''; ?>"<?php echo cc_page('banner.zoom') === 'tight' ? ' style="--zs:1.2;--ze:1.38"' : (cc_page('banner.zoom') === 'fit' ? ' style="--zs:1;--ze:1.32"' : ''); ?> aria-labelledby="category-title">
     <?php if (cc_page_has('banner.video')) : ?><video class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.video'))); ?>" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     <?php elseif (cc_page_has('banner.image')) : ?><img class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.image'))); ?>" alt="" aria-hidden="true" width="1152" height="576" fetchpriority="high"<?php echo cc_page_has('banner.position') ? ' style="object-position:' . esc_attr(cc_page('banner.position')) . '"' : ''; ?>><?php endif; ?>
     <div class="site-container category-banner-content">
-      <?php if (cc_page_has('banner.kicker')) : ?><p class="category-kicker"><?php cc_page_e('banner.kicker'); ?></p><?php endif; ?>
-      <h1 id="category-title"><?php echo esc_html(cc_tc($title)); ?></h1>
-      <?php if (cc_page_has('banner.tagline')) : ?><p class="category-tagline<?php echo cc_page_has('banner.tagline_speed') ? ' is-sentence' : ''; ?>" data-typewriter<?php echo cc_page_has('banner.tagline_speed') ? ' data-speed="' . (int) cc_page('banner.tagline_speed') . '"' : ''; ?>><?php echo nl2br(esc_html(cc_page('banner.tagline'))); ?></p><?php endif; ?>
-      <?php if (cc_page_has('banner.lead')) : ?><p class="category-lead<?php echo cc_page_has('banner.type_lead') ? ' is-boxed' : ''; ?>"<?php echo cc_page_has('banner.type_lead') ? ' data-typewriter data-speed="' . (int) cc_page('banner.type_lead') . '"' : ''; ?>><?php cc_page_e('banner.lead'); ?></p><?php endif; ?>
+      <?php if (cc_page_has('banner.kicker')) : ?><p class="<?php echo $ez_banner ? 'ez-banner-kicker' : 'category-kicker'; ?>"><?php cc_page_e('banner.kicker'); ?></p><?php endif; ?>
+      <h1 id="category-title"><?php echo $ez_banner ? cc_html($title) : esc_html(cc_tc($title)); ?></h1>
+      <?php if ($ez_banner && cc_page_has('banner.tagline')) : ?><p class="ez-banner-tagline"><?php echo nl2br(esc_html(cc_page('banner.tagline'))); ?></p><?php elseif (cc_page_has('banner.tagline')) : ?><p class="category-tagline<?php echo cc_page_has('banner.tagline_speed') ? ' is-sentence' : ''; ?>" data-typewriter<?php echo cc_page_has('banner.tagline_speed') ? ' data-speed="' . (int) cc_page('banner.tagline_speed') . '"' : ''; ?>><?php echo nl2br(esc_html(cc_page('banner.tagline'))); ?></p><?php endif; ?>
+      <?php if (cc_page_has('banner.lead')) : ?><p class="category-lead<?php echo cc_page_has('banner.type_lead') ? ' is-boxed' : ''; ?>"<?php echo cc_page_has('banner.type_lead') ? ' data-typewriter data-speed="' . (int) cc_page('banner.type_lead') . '"' : ''; ?>><?php echo $ez_banner ? cc_html(cc_page('banner.lead')) : esc_html(cc_page('banner.lead')); ?></p><?php endif; ?>
       <?php if (cc_page_has('banner.shop_url')) : ?><div class="category-actions"><a href="<?php echo esc_url(cc_link(cc_page('banner.shop_url'))); ?>" class="<?php echo cc_btn('shop', 'default', 'cc-shop-btn banner-shop'); ?>" target="_blank" rel="noopener"><?php echo cc_icon('shopping-cart'); ?><?php echo esc_html(cc_page('banner.shop_label') ?: 'SHOP NOW'); ?></a></div><?php endif; ?>
       <?php if (cc_page_has('banner.quote_label')) : ?><div class="category-actions"><a href="<?php echo esc_url(cc_url('contact')); ?>" class="<?php echo cc_btn(); ?>"><?php cc_page_e('banner.quote_label'); ?><?php echo cc_icon('arrow-right'); ?></a><?php if (cc_page_has('banner.call_label')) : ?><a href="<?php echo esc_attr(cc_content('company.phone_href')); ?>" class="<?php echo cc_btn('outline', 'default', 'category-secondary'); ?>"><?php echo esc_html(trim(cc_page('banner.call_label') . ' ' . cc_content('company.phone'))); ?></a><?php endif; ?></div><?php endif; ?>
     </div>

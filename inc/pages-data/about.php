@@ -31,7 +31,7 @@ return [
                 'og_description' => 'Fostering long-term value for the people and institutions that power our communities.',
                 'schema_about' => 'Mission, vision and values of Competitive Choice', 'page_type' => 'AboutPage',
             ],
-            'banner' => ['zoom' => true, 'title' => 'About Us', 'tagline' => "Guided by Purpose\nDriven by Vision", 'lead' => 'People who deliver. Partners you can count on. Since 2003.', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-header.jpg'],
+            'banner' => ['style' => 'ez', 'kicker' => 'ABOUT US', 'title' => 'About Us', 'tagline' => "Guided by Purpose\nDriven by Vision", 'lead' => 'People who deliver. Partners you can count on. Since 2003.', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-header.jpg'],
             'breadcrumb' => ['home' => 'Home', 'current' => 'About Us'],
             'blocks' => [
                 ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
@@ -72,7 +72,7 @@ return [
                 'og_description' => 'A high-performance organization with a purpose.',
                 'schema_about' => 'Culture and community involvement at Competitive Choice', 'page_type' => 'AboutPage',
             ],
-            'banner' => ['zoom' => true, 'position' => 'center 64%', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-culture-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Community & Culture', 'tagline' => "Empowering Cultures\nStrengthening Community Bonds", 'lead' => 'A collaborative, innovative culture built on high standards, service and giving back.'],
+            'banner' => ['style' => 'ez', 'position' => 'center 64%', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-culture-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Community & Culture', 'tagline' => "Empowering Cultures\nStrengthening Community Bonds", 'lead' => 'A collaborative, innovative culture built on high standards,<br>service and giving back.'],
             'breadcrumb' => $crumb('Community & Culture'),
             'blocks' => [
                 ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
@@ -102,7 +102,7 @@ return [
                 'og_description' => 'National, state, local and federal certifications that support supplier diversity goals.',
                 'schema_about' => 'Business certifications held by Competitive Choice', 'page_type' => 'AboutPage',
             ],
-            'banner' => ['kicker' => 'ABOUT US', 'title' => 'Certified for Success', 'tagline' => 'Recognized at the national, state, local and federal levels', 'image' => $img('women6.jpg')],
+            'banner' => ['style' => 'ez', 'kicker' => 'ABOUT US', 'title' => 'Certified for Success', 'tagline' => 'Recognized at the national, state, local and federal levels', 'image' => $img('women6.jpg')],
             'breadcrumb' => $crumb('Certifications'),
             'blocks' => [
                 ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
@@ -178,7 +178,7 @@ return [
                 'og_description' => 'Pre-negotiated cooperative contracts and federal schedules for public-sector buyers.',
                 'schema_about' => 'Cooperative purchasing contracts and federal schedules', 'page_type' => 'CollectionPage',
             ],
-            'banner' => ['zoom' => true, 'image' => 'wp-content/themes/competitive-choice/assets/images/about-coops-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Co-Ops & Schedules', 'tagline' => 'Empowering Your Procurement Experience', 'lead' => 'Multiple cooperative contracts give public-sector customers access to high-quality products and services with cost savings and efficiency.'],
+            'banner' => ['style' => 'ez', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-coops-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Co-Ops & Schedules', 'tagline' => 'Empowering Your Procurement Experience', 'lead' => 'Multiple cooperative contracts give public-sector customers<br>access to high-quality products and services with cost<br>savings and efficiency.'],
             'breadcrumb' => $crumb('Co-Ops & Schedules'),
             'blocks' => [
                 ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
@@ -271,7 +271,7 @@ return [
                 'og_description' => 'Federal and construction projects supplied by Competitive Choice.',
                 'schema_about' => 'Past performance and project experience', 'page_type' => 'CollectionPage',
             ],
-            'banner' => ['zoom' => true, 'image' => 'wp-content/themes/competitive-choice/assets/images/about-past-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Past Performances', 'lead' => 'Federal contracts and major construction projects supplied by our team.'],
+            'banner' => ['style' => 'ez', 'image' => 'wp-content/themes/competitive-choice/assets/images/about-past-header.jpg', 'kicker' => 'ABOUT US', 'title' => 'Past Performances', 'lead' => 'Federal contracts and major construction projects<br>supplied by our team.'],
             'breadcrumb' => $crumb('Past Performances'),
             'blocks' => [
                 ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
