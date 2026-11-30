@@ -84,7 +84,7 @@ return [
                 'og_description' => 'Houston-based. National reach. Industries where infrastructure cannot fail.',
                 'schema_about' => 'Industries served by Competitive Choice', 'page_type' => 'CollectionPage',
             ],
-            'banner' => ['image' => 'wp-content/themes/competitive-choice/assets/images/ws-hero.jpg', 'image_alt' => 'A team of healthcare professionals smiling together', 'title' => 'Our Reach<br>and Impact', 'lead' => 'Who benefits from our services'],
+            'banner' => ['video' => 'wp-content/themes/competitive-choice/assets/video/whoweserve.mp4', 'image' => 'wp-content/themes/competitive-choice/assets/images/ws-poster.jpg', 'image_alt' => 'A team of healthcare professionals smiling together', 'title' => 'Our Reach<br>and Impact', 'lead' => 'Who benefits from our services'],
             'industries' => ['title' => 'INDUSTRIES WE SERVE', 'description' => 'CCI serves industries where infrastructure cannot fail and operational discipline is non-negotiable. We ship nationally, and our certifications fit federal, state, municipal, and commercial procurement workflows.', 'items' => [
                 ['id' => 'healthcare', 'title' => 'HEALTHCARE', 'icon' => 'healthcare', 'w' => 37.33, 'text' => 'Hospitals, clinics, urgent care, long-term care, medical office buildings.'],
                 ['id' => 'water-wastewater', 'title' => 'WATER & WASTEWATER', 'icon' => 'water', 'w' => 30, 'text' => 'Municipal water authorities, treatment plants, pumping stations and more.'],

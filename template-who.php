@@ -10,7 +10,8 @@ $img = fn($f) => cc_img('wp-content/themes/competitive-choice/assets/images/' . 
 ?>
 <main class="category-page ws-page">
   <section class="category-banner ez-banner ws-banner" aria-labelledby="ws-title">
-    <img class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.image'))); ?>" alt="<?php echo esc_attr(cc_page('banner.image_alt')); ?>" width="1920" height="823" fetchpriority="high">
+    <?php if (cc_page_has('banner.video')) : ?><video class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.video'))); ?>"<?php echo cc_page_has('banner.image') ? ' poster="' . esc_url(cc_img(cc_page('banner.image'))) . '"' : ''; ?> autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <?php elseif (cc_page_has('banner.image')) : ?><img class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.image'))); ?>" alt="<?php echo esc_attr(cc_page('banner.image_alt')); ?>" width="1920" height="823" fetchpriority="high"><?php endif; ?>
     <div class="site-container category-banner-content">
       <h1 id="ws-title"><?php echo cc_html(cc_page('banner.title')); ?></h1>
       <p class="category-lead"><?php echo cc_html(cc_page('banner.lead')); ?></p>
