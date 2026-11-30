@@ -159,8 +159,8 @@ return [
                 'og_description' => 'Preventive, eco-conscious drain maintenance for healthcare, education, government and food service.',
                 'schema_about' => 'Drain care and wastewater maintenance services',
             ],
-            'banner' => ['image' => 'svc-drain-banner-v4.jpg', 'title' => 'Drain Maintenance Services',
-                'lead' => 'Preventive, eco-conscious drain care that keeps systems clean, free-flowing and compliant.'],
+            'banner' => ['image' => 'svc-drain-banner-v4.jpg', 'style' => 'ez', 'title' => 'Drain Maintenance Services',
+                'lead' => 'Preventive, eco-conscious drain care that keeps<br>systems clean, free-flowing and compliant.'],
             'overview' => [
                 'title' => 'Total Drain Care that protects your facility',
                 'paragraphs' => [

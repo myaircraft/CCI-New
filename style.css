@@ -1210,3 +1210,14 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .mega-menu.is-compact { right: auto; width: max-content; min-width: 364px; max-width: 442px; }
 .mega-menu.is-compact[data-menu-panel="who-we-serve"] { min-width: 600px; max-width: 700px; }
 .mega-menu.is-compact[data-menu-panel="who-we-serve"] .mega-links { display: grid; grid-template-columns: repeat(2, 1fr); }
+
+/* Services banner in the supplies-page header style (opt-in with banner.style = ez): dark navy layer fading right, left-aligned type, yellow kicker */
+.category-page .category-banner.ez-banner { min-height: 480px; text-align: left; }
+.category-page .category-banner.ez-banner::after { background: linear-gradient(90deg, rgba(13,23,58,.97) 0%, rgba(13,23,58,.9) 26%, rgba(13,23,58,.62) 48%, rgba(13,23,58,.2) 74%, rgba(13,23,58,0) 100%); }
+.category-page .category-banner.ez-banner .category-banner-content { text-align: left; padding-block: 64px; }
+.category-page .category-banner.ez-banner h1 { max-width: none; margin: 0; text-align: left; line-height: 1.05; font-weight: 700; color: #fff; white-space: nowrap; }
+.category-page .category-banner.ez-banner .category-lead { max-width: none; margin: 2.2rem 0 0; text-align: left; color: #fff; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.55; font-weight: 400; white-space: nowrap; }
+.category-page .category-banner.ez-banner .category-actions { justify-content: flex-start; align-items: center; margin-top: 2rem; }
+.category-page .category-banner.ez-banner .ez-banner-kicker { text-align: left; }
+@media (max-width: 900px) { .category-page .category-banner.ez-banner h1, .category-page .category-banner.ez-banner .category-lead { white-space: normal; } }
+@media (max-width: 767px) { .category-page .category-banner.ez-banner { min-height: 0; } .category-page .category-banner.ez-banner::after { background: rgba(13,23,58,.82); } }

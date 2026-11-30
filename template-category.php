@@ -8,15 +8,16 @@
 get_header();
 $title = cc_page('banner.title') ?: get_the_title();
 $banner_image = cc_page('banner.image');
+$ez_banner = cc_page('banner.style') === 'ez';
 ?>
 <main class="category-page">
 
-  <section class="category-banner" aria-labelledby="category-title">
+  <section class="category-banner<?php echo $ez_banner ? ' ez-banner' : ''; ?>" aria-labelledby="category-title">
     <?php if ($banner_image) : ?><img class="category-banner-photo" src="<?php echo esc_url(cc_img($banner_image)); ?>" alt="" aria-hidden="true" width="1152" height="576" fetchpriority="high"><?php endif; ?>
     <div class="site-container category-banner-content">
-      <?php if (cc_page_has('banner.kicker')) : ?><p class="category-kicker"><?php cc_page_e('banner.kicker'); ?></p><?php endif; ?>
-      <h1 id="category-title"><?php echo esc_html(cc_tc($title)); ?></h1>
-      <?php if (cc_page_has('banner.lead')) : ?><p class="category-lead"><?php cc_page_e('banner.lead'); ?></p><?php endif; ?>
+      <?php if (cc_page_has('banner.kicker')) : ?><p class="<?php echo $ez_banner ? 'ez-banner-kicker' : 'category-kicker'; ?>"><?php cc_page_e('banner.kicker'); ?></p><?php endif; ?>
+      <h1 id="category-title"><?php echo $ez_banner ? cc_html($title) : esc_html(cc_tc($title)); ?></h1>
+      <?php if (cc_page_has('banner.lead')) : ?><p class="category-lead"><?php echo $ez_banner ? cc_html(cc_page('banner.lead')) : esc_html(cc_page('banner.lead')); ?></p><?php endif; ?>
       <div class="category-actions">
         <a href="<?php echo esc_url(cc_url('contact')); ?>" class="<?php echo cc_btn(); ?>"><?php cc_page_e('banner.quote_label'); ?><?php echo cc_icon('arrow-right'); ?></a>
         <a href="<?php echo esc_attr(cc_content('company.phone_href')); ?>" class="<?php echo cc_btn('outline', 'default', 'category-secondary'); ?>"><?php echo esc_html(trim(cc_page('banner.call_label') . ' ' . cc_content('company.phone'))); ?></a>
