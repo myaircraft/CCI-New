@@ -216,7 +216,7 @@ $ez_banner = cc_page('banner.style') === 'ez';
             <label><span class="sr-only">Company or organization</span><input type="text" name="cc_company" autocomplete="organization" placeholder="Company or organization"></label>
           </div>
           <label><span class="sr-only">How can we help?</span><textarea name="cc_message" rows="5" required placeholder="How can we help? Tell us what you are looking for, such as products or services, quantities, delivery location and timing."></textarea></label>
-          <button type="submit" class="<?php echo cc_btn('shop', 'default', 'contact-submit'); ?>">SEND MY REQUEST<?php echo cc_icon('arrow-right'); ?></button>
+          <button type="submit" class="<?php echo cc_btn('default', 'default', 'contact-submit'); ?>">SEND MY REQUEST<?php echo cc_icon('arrow-right'); ?></button>
           <p class="contact-form-privacy">We’ll only use your information to respond to your request.</p>
         </form>
       </div>
