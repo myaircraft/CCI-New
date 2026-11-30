@@ -1586,3 +1586,6 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 /* Fire page: bigger products subtitle, centered FAQ intro sentence */
 .fx-products .fx-sub { font-size: max(14px, calc(var(--pt) * 11)); }
 .fx-page .ez-faq-intro .ez-sub { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* Footer social icons in the brand navy */
+.footer-socials a, .footer-socials a:hover, .footer-socials a:focus-visible { color: #0D173A; }
