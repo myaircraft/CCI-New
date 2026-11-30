@@ -1266,7 +1266,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .hm-intro-copy p { margin-top: calc(var(--pt) * 3); font: 400 calc(var(--pt) * 6.7)/1.27 Roboto, Arial, sans-serif; color: #555; }
 .hm-intro blockquote { position: relative; margin: calc(var(--pt) * 15) 0 0 calc(var(--pt) * -7.3); padding: calc(var(--pt) * 9) calc(var(--pt) * 8) calc(var(--pt) * 9) calc(var(--pt) * 17.7); background: #f1f1f1; font: italic 400 calc(var(--pt) * 11.2)/1.07 Roboto, Arial, sans-serif; color: #111; }
 .hm-intro blockquote::before { content: ""; position: absolute; left: calc(var(--pt) * 7.7); top: calc(var(--pt) * 6); bottom: calc(var(--pt) * 6); width: calc(var(--pt) * 2.4); background: #F5C542; }
-.hm-certs { margin-top: calc(var(--pt) * 11); display: flex; justify-content: center; align-items: center; gap: calc(var(--pt) * 15); }
+.hm-intro .hm-certs { margin-top: calc(var(--pt) * 11); display: flex; justify-content: center; align-items: center; gap: calc(var(--pt) * 15); }
 .hm-certs img { display: block; height: auto; }
 .hm-intro figure img { display: block; width: 100%; height: auto; }
 
