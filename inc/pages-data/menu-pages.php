@@ -9,10 +9,11 @@ if (!defined('ABSPATH')) exit;
 $fire = fn($file) => 'wp-content/themes/competitive-choice/assets/images/fire/' . $file;
 $who = fn($file) => 'wp-content/themes/competitive-choice/assets/images/who/' . $file;
 $shop_fclx = 'link:fclx_extinguisher';
+$fcl = fn($file) => 'wp-content/themes/competitive-choice/assets/images/' . $file;
 
 return [
     'fire-suppression' => [
-        'title' => 'Fire Suppression', 'parent' => '', 'template' => 'info', 'order' => 20,
+        'title' => 'Fire Suppression', 'parent' => '', 'template' => 'fcl', 'order' => 20,
         'content' => [
             'seo' => [
                 'title' => 'Lithium-Ion Battery Fire Suppression | FCL-X | Competitive Choice',
@@ -21,41 +22,39 @@ return [
                 'og_description' => 'FCL-X penetrates the battery, cools and neutralizes, and helps prevent re-ignition.',
                 'schema_about' => 'Lithium-ion battery fire suppression products', 'page_type' => 'CollectionPage',
             ],
-            'banner' => ['image' => $fire('fire-banner-v4.jpg'), 'title' => 'Fire Suppression', 'tagline' => 'FCL-X is the innovative, PFAS-free, water-based lithium-ion battery fire suppressant, engineered to cool, neutralize and help prevent re-ignitions, available as extinguishers, refills and concentrate.', 'tagline_speed' => 40, 'shop_url' => $shop_fclx, 'shop_label' => 'SHOP NOW'],
-            'breadcrumb' => ['home' => 'Home', 'current' => 'Fire Suppression'],
-            'blocks' => [
-                ['layout' => 'intro', 'id' => 'intro', 'paragraphs' => [
-                    'A lithium-ion fire does not play by the rules of an ordinary fire. It heats itself from the inside, spreads from cell to cell and can flare up again long after the flames are gone.',
-                    'Competitive Choice brings FCL-X, a PFAS-free, water-based suppressant built for exactly that problem, to the facilities, fleets and first responders who cannot afford to guess.',
+            'banner' => ['image' => $fcl('fcl-hero.jpg'), 'image_alt' => 'Firefighter and a burning electric vehicle during a lithium-ion battery fire', 'title' => 'The Fire Stops Here!', 'lead' => 'Innovative, water-based lithium-ion battery fire extinguishing agent engineered to cool, neutralize and help prevent re-ignition.',
+                'buttons' => [
+                    ['label' => 'VIEW CLASSROOM SESSION', 'link' => 'https://fcl-x.com/media/', 'style' => 'yellow', 'external' => true],
+                    ['label' => 'VIEW BURN DEMO', 'link' => 'https://fcl-x.com/media/', 'style' => 'yellow', 'external' => true],
+                    ['label' => 'DOWNLOAD TECH OVERVIEW', 'link' => 'https://fcl-x.com/wp-content/uploads/2026/02/FCL-Short-Presentation-FCLX-Focus-Feb-2026-v2-No-Video.pdf', 'style' => 'white', 'external' => true],
+                    ['label' => 'SHOP FCL-X PRODUCTS', 'link' => $shop_fclx, 'style' => 'white', 'external' => true],
                 ]],
-                ['layout' => 'cards', 'id' => 'why', 'tint' => true, 'icons' => true, 'size' => 'lg', 'caps' => true, 'title' => 'Why Lithium Fires Are Different', 'description' => 'Lithium-ion battery fires behave differently from ordinary combustible fires. Heat can propagate from cell to cell, releasing hazardous gases and creating an ongoing risk of re-ignition.', 'items' => [
-                    ['title' => 'Thermal Runaway', 'image' => $fire('thermal_icon.png'), 'description' => 'Cell failure can trigger rapidly escalating heat, even without oxygen.'],
-                    ['title' => 'Toxic Off-Gases', 'image' => $fire('toxic_icon.png'), 'description' => 'Damaged cells can release hazardous vapors and particulates.'],
-                    ['title' => 'Re-Ignition Risk', 'image' => $fire('risk_icon.png'), 'description' => 'Residual heat can cause repeated flare-ups hours or days later.'],
-                ]],
-                ['layout' => 'steps', 'id' => 'how', 'title' => 'How FCL-X Works', 'items' => [
-                    ['title' => 'Penetrates the Battery', 'image' => $fire('penetrates_icon.png'), 'description' => 'Reaches into the cell structure instead of remaining only on the surface.'],
-                    ['title' => 'Cools + Neutralizes', 'image' => $fire('cools_icon.png'), 'description' => 'Absorbs heat while helping reduce hazardous off-gases.'],
-                    ['title' => 'Prevents Re-Ignition', 'image' => $fire('prevention_icon.png'), 'description' => 'Continues cooling the battery after visible flames are extinguished.'],
-                ]],
-                ['layout' => 'split', 'id' => 'built', 'tint' => true, 'title' => 'Built for the Fire That Water Alone Can’t Stop.', 'paragraphs' => [
-                    'Performance focused on the conditions that make lithium-ion incidents difficult to control.',
-                ], 'lines' => ['Deep Cell Penetration', 'Rapidly Cools and Lowers Temperature', 'Reduces Re-ignition and Flashover Risk'], 'image' => $fire('fclx_demo_poster.png'), 'gif' => $fire('fclx_demo.gif'), 'image_alt' => 'FCL-X demonstration'],
-                ['layout' => 'cards', 'id' => 'industries', 'icons' => true, 'size' => 'md', 'caps' => true, 'title' => 'Lithium Battery Fire Suppression by Industry', 'items' => [
-                    ['title' => 'Manufacturing & Warehousing', 'image' => $fire('manufacture_icon.png')],
-                    ['title' => 'Energy Storage System', 'image' => $fire('energy_icon.png')],
-                    ['title' => 'EVs & Charging Infrastructure', 'image' => $fire('ev_icon.png')],
-                    ['title' => 'Data Centers & Telecom', 'image' => $fire('datacenter_icon.png')],
-                    ['title' => 'Micro-mobility & Consumer Electronics', 'image' => $fire('mobility_icon.png')],
-                    ['title' => 'Healthcare & Industrial Equipment', 'image' => $fire('healthcare_icon.png')],
-                ]],
-                ['layout' => 'cards', 'id' => 'products', 'tint' => true, 'size' => 'product', 'caps' => true, 'title' => 'FCL-X Fire Suppressant Solutions', 'description' => 'Products', 'items' => [
-                    ['title' => 'FCL-X Extinguishers', 'image' => $fire('fireextinguisher_image.png'), 'description' => 'Ready-to-use lithium-ion fire extinguisher designed for first responders, facilities, and high-risk environments such as EV bays and battery storage areas.', 'url' => 'link:fclx_extinguisher', 'button_label' => 'SHOP NOW'],
-                    ['title' => 'Bulk + Recharge', 'image' => $fire('bulkrecharge_image.png'), 'description' => 'FCL-X refill solution for the FCL-X 2.5 Gallon Extinguisher. PFAS-free, water-based agent designed for lithium-ion fire suppression.', 'url' => 'link:fclx_bulk', 'button_label' => 'SHOP NOW'],
-                    ['title' => 'Municipal + Industrial', 'image' => $fire('concentrate_image.png'), 'description' => 'A concentrated lithium-ion fire suppression agent engineered for fire departments and large-scale industrial emergencies.', 'url' => 'link:contact', 'internal' => true, 'button_label' => 'REQUEST A QUOTE'],
-                ]],
-                ['layout' => 'text', 'id' => 'specs', 'title' => 'Need Full Product Specs?', 'paragraphs' => ['Technical data, safety information and documentation for FCL-X are available from the manufacturer.'], 'button_label' => 'VIEW SPECS AT FCL-X.COM', 'button_link' => 'link:fclx_specs'],
-                ['layout' => 'faq', 'id' => 'faq', 'title' => 'Fire Suppression FAQs', 'description' => 'Straight answers to the questions facilities, fleets and fire departments ask about lithium-ion fires and FCL-X.', 'items' => [
+            'why' => ['title' => 'WHY LITHIUM FIRES ARE DIFFERENT', 'description' => 'Lithium-ion battery fires behave differently from ordinary combustible fires.<br>Heat can propagate from cell to cell, releasing hazardous gases and creating an ongoing risk of re-ignition.', 'items' => [
+                ['title' => 'THERMAL<br>RUNAWAY', 'icon' => $fcl('fcl-thermal.png'), 'text' => 'Cell failure can trigger rapidly escalating heat, even without oxygen.'],
+                ['title' => 'TOXIC<br>OFF-GASES', 'icon' => $fcl('fcl-toxic.png'), 'text' => 'Damaged cells can release hazardous vapors and particulates.'],
+                ['title' => 'RE-IGNITION<br>RISK', 'icon' => $fcl('fcl-risk.png'), 'text' => 'Residual heat can cause repeated flare-ups hours or days later.'],
+            ]],
+            'how' => ['title' => 'HOW FCL-X WORKS?', 'image' => $fcl('fcl-battery.jpg'), 'items' => [
+                ['num' => '1', 'icon' => $fcl('fcl-penetrates.png'), 'title' => 'PENETRATES', 'text' => 'Reaches into the cell structure instead of remaining only on the surface.'],
+                ['num' => '2', 'icon' => $fcl('fcl-cools.png'), 'title' => 'COOLS + NEUTRALIZES', 'text' => 'Absorbs heat while helping reduce hazardous off-gases.'],
+                ['num' => '3', 'icon' => $fcl('fcl-prevention.png'), 'title' => 'PREVENTS RE-IGNITION', 'text' => 'Continues cooling the battery after visible flames are extinguished.'],
+            ]],
+            'built' => ['title' => 'BUILD FOR THE FIRE THAT<br>WATER ALONE CAN’T STOP.', 'text' => 'Performance focused on the conditions that make lithium-ion incidents difficult to control.', 'lines' => ['Rapid Cooling', 'Deep Cell Penetration', 'Reduced Re-Ignition Risk'], 'image' => $fcl('fcl-demo.png'), 'image_alt' => 'FCL-X demonstration on a Kia EV9 lithium-ion battery fire'],
+            'industries' => ['title' => 'LITHIUM BATTERY FIRE SUPPRESSION BY INDUSTRY', 'items' => [
+                ['title' => 'Manufacturing<br>& Warehousing', 'icon' => $fcl('fcl-manufacture.png')],
+                ['title' => 'Energy Storage<br>System', 'icon' => $fcl('fcl-energy.png')],
+                ['title' => 'EVs & Charging<br>Infrastructure', 'icon' => $fcl('fcl-ev.png')],
+                ['title' => 'Data Centers<br>& Telecom', 'icon' => $fcl('fcl-datacenter.png')],
+                ['title' => 'Micro-mobility &<br>Consumer Electronics', 'icon' => $fcl('fcl-mobility.png')],
+                ['title' => 'Healthcare &<br>Industrial Equipment', 'icon' => $fcl('fcl-healthcare.png')],
+            ]],
+            'products' => ['title' => 'PRODUCTS', 'description' => 'FCL-X Fire Suppressant Solutions', 'items' => [
+                ['title' => 'FCL-X EXTINGUISHERS', 'image' => $fcl('fcl-extinguisher.png'), 'text' => 'Ready-to-use lithium-ion fire extinguisher designed for first responders, facilities, and high-risk environments such as EV bays and battery storage areas.', 'link' => 'link:fclx_extinguisher', 'label' => 'SHOP NOW', 'external' => true],
+                ['title' => 'BULK + RECHARGE', 'image' => $fcl('fcl-bulk.png'), 'text' => 'FCL-X refill solution for the FCL-X 2.5 Gallon Extinguisher. PFAS-free, water-based agent designed for lithium-ion fire suppression.', 'link' => 'link:fclx_bulk', 'label' => 'SHOP NOW', 'external' => true],
+                ['title' => 'MUNICIPAL + INDUSTRIAL', 'image' => $fcl('fcl-industrial.png'), 'text' => 'A concentrated lithium-ion fire suppression agent engineered exclusively for fire departments and large-scale industrial emergencies.', 'link' => 'link:contact', 'label' => 'SHOP NOW', 'external' => false],
+            ]],
+            'faq' => ['title' => 'Fire Suppression FAQs', 'description' => 'Straight answers to the questions facilities, fleets and fire departments ask about lithium-ion fires and FCL-X.', 'items' => [
+
                     ['question' => 'Why can’t a standard fire extinguisher stop a lithium-ion battery fire?', 'answer' => 'A lithium-ion fire does not depend on outside oxygen the way an ordinary fire does. When a cell fails, it can heat itself from the inside in a chain reaction called thermal runaway, passing heat to neighboring cells. Surface-only agents can knock down visible flames while the cells underneath stay hot, which is why these fires can flare up again. FCL-X is designed to reach into the cell structure and keep cooling, not just coat the surface.'],
                     ['question' => 'What is FCL-X and how does it work?', 'answer' => 'FCL-X is an innovative, PFAS-free, water-based lithium-ion battery fire extinguishing agent engineered to cool, neutralize and help prevent re-ignition. It works in three steps: it penetrates the battery, it cools the cells and helps neutralize hazardous off-gases, and it keeps cooling after visible flames are out so the risk of re-ignition is reduced.'],
                     ['question' => 'What does PFAS-free mean, and why does it matter?', 'answer' => 'PFAS are persistent chemicals used in some traditional firefighting foams, and many organizations are now moving away from them because of environmental, health and regulatory concerns. FCL-X is PFAS-free and water-based, which helps facilities, fire departments and municipalities protect people and property without adding a PFAS burden to their programs.'],
@@ -68,8 +67,7 @@ return [
                     ['question' => 'Is FCL-X UL-listed or third-party tested?', 'answer' => 'Yes. In independent testing by Kiwa under the NTA 8133 lithium-ion battery standard, FCL-X passed both tests with no re-ignition. The agent also holds a UL Certificate of Compliance for Class A fires, and NC State testing confirmed it is PFAS-free. Sage Labs also tested it independently, and the results show improved capabilities over water and traditional extinguishing agents. LC50 testing confirmed the agent contains no PFAS and is groundwater safe.'],
                     ['question' => 'What fire classes can FCL-X be used on?', 'answer' => 'Our extinguishers are capable of suppressing Class A fires at least 3x faster than water. There is currently no UL rating for any of our extinguishers for Class A, B, C, D or K fires. We are starting a new certification project with UL to seek multi-class ratings, expected to be completed in 2028, based on UL’s process.'],
                     ['question' => 'Is it safe on people, electronics and equipment, and how do I clean up after use?', 'answer' => 'FCL-X contains no PFAS chemicals and is safe for groundwater. It leaves a light residue that the manufacturer describes as non-corrosive and non-conductive. Wear gloves and eye protection, wipe up with water and standard cleaning products, and dispose of waste according to local regulations.'],
-                ]],
-            ],
+            ]],
             'related' => ['title' => 'More from Competitive Choice', 'links' => [['label' => 'Fire & Safety Supplies', 'link' => '/supplies/fire-safety/'], ['label' => 'Who We Serve', 'link' => 'link:industries'], ['label' => 'Contact Our Team', 'link' => 'link:contact']]],
         ],
     ],
