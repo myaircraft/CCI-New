@@ -1392,7 +1392,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .ws-grid { margin: calc(var(--pt) * 33) auto 0; width: calc(var(--pt) * 637.3); display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--pt) * 27.7) calc(var(--pt) * 34.5); text-align: left; }
 .ws-card { position: relative; background: #fff; height: calc(var(--pt) * 99); padding: calc(var(--pt) * 12) calc(var(--pt) * 12) 0 calc(var(--pt) * 67.3); color: #231f20; scroll-margin-top: calc(var(--pt) * 20); }
 .ws-icon { position: absolute; top: calc(var(--pt) * 18.5); left: 0; height: auto; transform: translateX(calc(var(--pt) * 34.2)) translateX(-50%); }
-.ws-card h3 { font: 700 calc(var(--pt) * 17.1)/1 Rajdhani, Roboto, sans-serif; color: #231f20; letter-spacing: 0; }
+.ws-card h3 { font: 700 calc(var(--pt) * 17.1)/.84 Rajdhani, Roboto, sans-serif; color: #231f20; letter-spacing: 0; }
 .ws-card p { margin-top: calc(var(--pt) * 2.6) !important; font: 400 calc(var(--pt) * 9)/1.06 Roboto, Arial, sans-serif; color: #555; }
 .ws-footprint { background: #fff; padding: calc(var(--pt) * 42) 0; }
 .ws-fp-box { position: relative; width: calc(var(--pt) * 648); height: calc(var(--pt) * 123); margin: 0 auto; border: 1px solid #cfd0d2; box-sizing: border-box; }
@@ -1418,3 +1418,6 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
   .ws-fp-stat strong { font-size: 56px; } .ws-fp-stat span { font-size: 18px; }
 }
 @media (max-width: 560px) { .ws-grid { grid-template-columns: 1fr; } }
+
+/* Who We Serve banner: same live-text header as the other pages */
+.ws-page .ws-banner .category-lead { margin-top: 1.4rem; }

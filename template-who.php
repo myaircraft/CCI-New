@@ -8,11 +8,13 @@
 get_header();
 $img = fn($f) => cc_img('wp-content/themes/competitive-choice/assets/images/' . $f);
 ?>
-<main class="ws-page">
-  <section class="ws-hero" aria-labelledby="ws-title">
-    <img src="<?php echo esc_url(cc_img(cc_page('banner.image'))); ?>" alt="<?php echo esc_attr(cc_page('banner.image_alt')); ?>" width="1728" height="401" fetchpriority="high">
-    <h1 id="ws-title" class="ws-sr"><?php echo esc_html(cc_page('banner.title')); ?></h1>
-    <p class="ws-sr"><?php cc_page_e('banner.lead'); ?></p>
+<main class="category-page ws-page">
+  <section class="category-banner ez-banner ws-banner" aria-labelledby="ws-title">
+    <img class="category-banner-photo" src="<?php echo esc_url(cc_img(cc_page('banner.image'))); ?>" alt="<?php echo esc_attr(cc_page('banner.image_alt')); ?>" width="1920" height="823" fetchpriority="high">
+    <div class="site-container category-banner-content">
+      <h1 id="ws-title"><?php echo cc_html(cc_page('banner.title')); ?></h1>
+      <p class="category-lead"><?php echo cc_html(cc_page('banner.lead')); ?></p>
+    </div>
   </section>
 
   <section class="ws-industries" aria-labelledby="ws-ind-title"><div class="ws-wrap">
