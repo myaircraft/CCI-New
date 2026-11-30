@@ -36,14 +36,20 @@
         c.setAttribute('data-active', on ? 'true' : 'false');
         c.setAttribute('aria-expanded', on ? 'true' : 'false');
       });
-      panels.forEach(function (p) { p.hidden = p.getAttribute('data-menu-panel') !== id; });
+      panels.forEach(function (p) {
+        p.hidden = p.getAttribute('data-menu-panel') !== id;
+        if (!p.hidden && p.classList.contains('is-compact')) {
+          var ctl = controls.filter(function (c) { return c.getAttribute('data-menu') === id; })[0];
+          if (ctl) { p.style.left = Math.max(0, Math.min(ctl.offsetLeft, p.parentNode.clientWidth - p.offsetWidth)) + 'px'; }
+        }
+      });
     }
 
     controls.forEach(function (c) {
       var id = c.getAttribute('data-menu');
       c.addEventListener('mouseenter', function () { setActive(id); });
       c.addEventListener('focus', function () { setActive(id); });
-      c.addEventListener('click', function () { setActive(active === id ? null : id); });
+      c.addEventListener('click', function () { if (c.tagName === 'A') return; setActive(active === id ? null : id); });
     });
     panels.forEach(function (p) { p.addEventListener('mouseleave', function () { setActive(null); }); });
     if (quote) quote.addEventListener('mouseenter', function () { setActive(null); });

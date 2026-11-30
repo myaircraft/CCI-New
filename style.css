@@ -1205,3 +1205,9 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .ez-fit-items.has-5 p { font-size: 13px; line-height: 1.5; }
 @media (max-width: 1000px) { .ez-fit-items.has-5 { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 800px) { .ez-fit-items.has-5 { grid-template-columns: 1fr; } }
+
+/* About Us and Who We Serve: compact dropdown under its own menu item, not full width */
+.mega-menu.is-compact { right: auto; width: max-content; min-width: 280px; max-width: 340px; }
+.mega-menu.is-compact .mega-inner { padding: 14px; }
+.mega-menu.is-compact .mega-links a { padding-block: 8px; }
+.mega-menu.is-compact .mega-column-title { margin-bottom: 10px; }
