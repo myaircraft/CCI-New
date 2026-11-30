@@ -1604,3 +1604,12 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 /* Contact page: the band above the footer shows the whole photo, uncropped */
 .final-cta.is-photo-only, .final-cta.section-space.is-photo-only { min-height: 0; padding: 0; margin-top: 0; }
 .final-cta.is-photo-only .band-photo { position: static; display: block; width: 100%; height: auto; transform: none; animation: none; object-fit: contain; }
+
+/* Contact form send button: brand navy with white text on hover, yellow arrow that moves forward */
+body .contact-submit.cc-b-primary { transition: background-color .2s, color .2s, border-color .2s; }
+body .contact-submit.cc-b-primary:hover, body .contact-submit.cc-b-primary:focus-visible { background: #0D173A; color: #fff; border-color: #0D173A; }
+.contact-submit svg { transition: transform .2s ease; }
+.contact-submit svg circle, .contact-submit svg path { transition: fill .2s, stroke .2s; }
+.contact-submit:hover svg, .contact-submit:focus-visible svg { transform: translateX(5px); }
+.contact-submit:hover svg circle, .contact-submit:focus-visible svg circle { fill: transparent; }
+.contact-submit:hover svg path, .contact-submit:focus-visible svg path { stroke: #FFC200; }
