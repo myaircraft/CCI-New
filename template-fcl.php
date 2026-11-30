@@ -51,7 +51,7 @@ $check = '<svg class="fx-check" viewBox="0 0 16 16" aria-hidden="true"><circle c
   <section class="fx-ind" aria-labelledby="fx-ind-title">
     <h2 id="fx-ind-title"><?php cc_page_e('industries.title'); ?></h2>
     <ul class="fx-ind-grid"><?php foreach (cc_page_list('industries.items') as $it) : ?>
-      <li><img src="<?php echo $img($it['icon'] ?? ''); ?>" alt="" aria-hidden="true" width="136" height="136" loading="lazy" decoding="async"><span><?php echo cc_html($it['title'] ?? ''); ?></span></li>
+      <li><span class="fx-ico<?php echo strpos($it['icon'] ?? '', 'fcl-ev') !== false ? ' is-wide' : ''; ?>"><img src="<?php echo $img($it['icon'] ?? ''); ?>" alt="" aria-hidden="true" width="136" height="136" loading="lazy" decoding="async"></span><span class="fx-ind-label"><?php echo cc_html($it['title'] ?? ''); ?></span></li>
     <?php endforeach; ?></ul>
   </section>
 

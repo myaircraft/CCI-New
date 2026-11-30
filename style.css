@@ -1524,12 +1524,14 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .fx-check { flex: none; width: calc(var(--pt) * 11); height: calc(var(--pt) * 11); }
 .fx-built figure img { display: block; width: 100%; height: auto; }
 
-.fx-ind { background: var(--navy); height: calc(var(--pt) * 198); box-sizing: border-box; padding-top: calc(var(--pt) * 28); text-align: center; color: #fff; }
+.fx-ind { background: #0D1426; height: calc(var(--pt) * 198); box-sizing: border-box; padding-top: calc(var(--pt) * 28); text-align: center; color: #fff; }
 .fx-ind h2 { font: 700 calc(var(--pt) * 26.1)/1.19 Rajdhani, Roboto, sans-serif; color: #fff; letter-spacing: 0; }
 .fx-ind-grid { width: calc(var(--pt) * 748); margin: calc(var(--pt) * 29) auto 0 !important; display: grid; grid-template-columns: repeat(6, 1fr); }
 .fx-ind-grid li { display: flex; flex-direction: column; align-items: center; }
-.fx-ind-grid img { display: block; height: calc(var(--pt) * 40); width: auto; }
-.fx-ind-grid span { margin-top: calc(var(--pt) * 10); font: 400 calc(var(--pt) * 9.9)/1.2 Roboto, Arial, sans-serif; color: #D6D8DE; }
+.fx-ico { display: flex; align-items: center; justify-content: center; height: calc(var(--pt) * 46.2); width: 100%; }
+.fx-ico img { display: block; flex: none; width: calc(var(--pt) * 46.2); height: calc(var(--pt) * 46.2); }
+.fx-ico.is-wide img { width: calc(var(--pt) * 55.7); height: calc(var(--pt) * 55.7); }
+.fx-ind-label { margin-top: calc(var(--pt) * 11); font: 400 calc(var(--pt) * 9.9)/1.2 Roboto, Arial, sans-serif; color: #D6D8DE; }
 
 .fx-products { background: var(--grey); padding: calc(var(--pt) * 30) 0 calc(var(--pt) * 34); text-align: center; }
 .fx-prod-grid { margin: calc(var(--pt) * 30) auto 0; width: calc(var(--pt) * 759.7); display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--pt) * 37.8); text-align: left; }
@@ -1548,7 +1550,7 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
   .fx-why-grid { width: 100%; grid-template-columns: 1fr; gap: 14px; margin-top: 24px; } .fx-why-card { height: auto; min-height: 110px; padding: 16px; gap: 14px; } .fx-why-card > img { width: 56px; height: 56px; } .fx-why-card h3 { font-size: 22px; } .fx-why-card p { font-size: 15px; line-height: 1.4; }
   .fx-how { height: auto; padding: 40px 20px 48px; } .fx-how h2 { padding-top: 0; font-size: 30px; } .fx-steps { margin: 24px 0 0 !important; grid-template-columns: 1fr; row-gap: 24px; } .fx-step-top { height: auto; gap: 14px; } .fx-num { font-size: 64px; } .fx-step-top img { width: 52px; height: 52px; } .fx-steps h3 { font-size: 17px; margin-top: 8px !important; } .fx-steps p { font-size: 15px; max-width: none; line-height: 1.4; } .fx-how::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(21,28,51,.7); }
   .fx-built { height: auto; grid-template-columns: 1fr; padding: 40px 20px; row-gap: 24px; } .fx-built h2 { font-size: 28px; padding-top: 0; } .fx-built-copy > p { font-size: 15px; max-width: none; } .fx-built li { font-size: 15px; gap: 8px; } .fx-check { width: 18px; height: 18px; } .fx-built ul { margin-top: 18px !important; }
-  .fx-ind { height: auto; padding: 40px 16px 44px; } .fx-ind h2 { font-size: 26px; } .fx-ind-grid { width: 100%; grid-template-columns: repeat(2, 1fr); row-gap: 24px; margin-top: 24px !important; } .fx-ind-grid img { height: 44px; } .fx-ind-grid span { font-size: 14px; }
+  .fx-ind { height: auto; padding: 40px 16px 44px; } .fx-ind h2 { font-size: 26px; } .fx-ind-grid { width: 100%; grid-template-columns: repeat(2, 1fr); row-gap: 24px; margin-top: 24px !important; } .fx-ico { height: 56px; } .fx-ico img { width: 56px; height: 56px; } .fx-ico.is-wide img { width: 68px; height: 68px; } .fx-ind-label { font-size: 14px; margin-top: 10px; }
   .fx-products { padding: 40px 16px; } .fx-prod-grid { width: 100%; grid-template-columns: 1fr; gap: 18px; max-width: 460px; } .fx-prod { height: auto; padding: 18px; } .fx-prod h3 { font-size: 18px; } .fx-prod img { width: 100%; } .fx-prod p { font-size: 15px; line-height: 1.45; } .fx-prod .fx-btn { margin-top: 18px; width: 140px; }
 }
 
