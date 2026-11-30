@@ -1221,3 +1221,5 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .category-page .category-banner.ez-banner .ez-banner-kicker { text-align: left; }
 @media (max-width: 900px) { .category-page .category-banner.ez-banner h1, .category-page .category-banner.ez-banner .category-lead { white-space: normal; } }
 @media (max-width: 767px) { .category-page .category-banner.ez-banner { min-height: 0; } .category-page .category-banner.ez-banner::after { background: rgba(13,23,58,.82); } }
+/* Same title type as the supplies page headers: Rajdhani Bold caps */
+.category-page .category-banner.ez-banner h1 { font-family: Rajdhani, Roboto, sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(36px, 5.2vw, 64px); line-height: 1.05; letter-spacing: .01em; }
