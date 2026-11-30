@@ -190,11 +190,13 @@ return [
                 ],
             ],
             'applications' => [
-                'title' => 'Where drain care matters most', 'description' => 'Facilities with heavy use or strict standards.',
+                'layout' => 'band', 'kicker' => 'BUILT FOR REAL FACILITIES', 'image' => 'wp-content/themes/competitive-choice/assets/images/drainsvc/band.jpg', 'image_alt' => 'Commercial kitchen floor drain in a clean stainless steel kitchen',
+                'tagline' => 'Cleaner Systems. Fewer Interruptions. Happier Facilities.',
+                'title' => 'Where Drain Care<br>Matters Most', 'description' => 'Facilities with heavy use or strict standards.',
                 'items' => [
-                    ['title' => 'Kitchens & food service', 'description' => 'Grease-heavy drains and floor sinks that need consistent preventive care.'],
-                    ['title' => 'Dialysis & healthcare', 'description' => 'Sanitary conditions that support patient comfort, safety and regulatory standards.'],
-                    ['title' => 'Education & government', 'description' => 'Restrooms, utility closets and floor drains across large facilities.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-fork.png', 'title' => 'Kitchens & food service', 'description' => 'Grease-heavy drains and floor sinks that need consistent preventive care.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-plus.png', 'title' => 'Dialysis & healthcare', 'description' => 'Sanitary conditions that support patient comfort, safety and regulatory standards.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/school.png', 'title' => 'Education & government', 'description' => 'Restrooms, utility closets and floor drains across large facilities.'],
                 ],
             ],
             'process' => [

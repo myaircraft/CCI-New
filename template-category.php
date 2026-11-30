@@ -60,7 +60,20 @@ $ez_banner = cc_page('banner.style') === 'ez';
     </section>
     <?php endif; ?>
 
-    <?php if (cc_page_has('applications.items')) : ?>
+    <?php if (cc_page_has('applications.items') && cc_page('applications.layout') === 'band') : ?>
+  </div>
+  <section class="ez-fit" aria-labelledby="applications-title">
+    <img class="ez-fit-photo" style="transform:translateX(0px)" src="<?php echo esc_url(cc_img(cc_page('applications.image'))); ?>" alt="<?php echo esc_attr(cc_page('applications.image_alt')); ?>" width="1920" height="823" loading="lazy" decoding="async">
+    <div class="site-container ez-fit-content">
+      <div class="ez-head is-center"><?php if (cc_page_has('applications.kicker')) : ?><p class="ez-kicker is-on-dark"><?php cc_page_e('applications.kicker'); ?></p><?php endif; ?><h2 id="applications-title" class="ez-title is-on-dark"><?php echo cc_html(cc_page('applications.title')); ?></h2><p class="ez-sub is-on-dark"><?php cc_page_e('applications.description'); ?></p></div>
+      <div class="ez-fit-grid"><div class="ez-fit-items"><?php foreach (cc_page_list('applications.items') as $it) : ?>
+        <div><?php if (!empty($it['icon_img'])) : ?><img class="ez-icon-img" src="<?php echo esc_url(cc_img($it['icon_img'])); ?>" alt="" aria-hidden="true" width="48" height="48" loading="lazy"><?php endif; ?><h3><?php echo esc_html($it['title'] ?? ''); ?></h3><p><?php echo esc_html($it['description'] ?? ''); ?></p></div>
+      <?php endforeach; ?></div>
+      <?php if (cc_page_has('applications.tagline')) : ?><p class="ez-tagline"><?php echo esc_html(cc_page('applications.tagline')); ?></p><?php endif; ?></div>
+    </div>
+  </section>
+  <div class="site-container">
+    <?php elseif (cc_page_has('applications.items')) : ?>
     <section class="category-section" aria-labelledby="applications-title">
       <div class="category-section-heading"><h2 id="applications-title"><?php echo esc_html(cc_tc(cc_page('applications.title'))); ?></h2><p><?php cc_page_e('applications.description'); ?></p></div>
       <div class="category-projects"><?php foreach (cc_page_list('applications.items') as $a) : ?><div><h3><?php echo esc_html(cc_tc($a['title'] ?? '')); ?></h3><p><?php echo esc_html($a['description'] ?? ''); ?></p></div><?php endforeach; ?></div>
