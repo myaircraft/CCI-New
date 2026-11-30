@@ -21,12 +21,13 @@ $why = [
 ];
 $arrow = '<svg class="hm-arrow" viewBox="0 0 26 10" aria-hidden="true"><path d="M1 5h23M20 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 ?>
+<noscript><style>.hm-page [data-typewriter]{visibility:visible!important}</style></noscript>
 <main class="hm-page">
 
   <section class="hm-hero" aria-labelledby="hero-title">
     <img class="hm-hero-photo" src="<?php echo esc_url($hm('hm-hero.jpg')); ?>" alt="Facility service technician installing a chemical dispenser in a commercial kitchen" width="1524" height="448" fetchpriority="high">
     <div class="hm-hero-copy">
-      <h1 id="hero-title">CRITICAL SUPPLIES &amp;<br>SERVICES FROM THE<br>COMPANY THAT <span>PERFORMS</span></h1>
+      <h1 id="hero-title" data-typewriter>CRITICAL SUPPLIES &amp;<br>SERVICES FROM THE<br>COMPANY THAT <span>PERFORMS</span></h1>
       <p>Chemical and construction supplies, recurring PM services &amp; chemical dispensing, and the FCL-X fire suppression platform, delivered through one woman-owned, certified, accountable partner. Shipping nationally.</p>
       <div class="hm-hero-actions">
         <a href="<?php echo esc_url(cc_url('contact')); ?>" class="hm-btn is-yellow">REQUEST A QUOTE</a>
@@ -36,13 +37,14 @@ $arrow = '<svg class="hm-arrow" viewBox="0 0 26 10" aria-hidden="true"><path d="
   </section>
 
   <section class="hm-stats" aria-label="Competitive Choice at a glance"><ul>
-    <?php foreach ($stats as $s) : ?><li><strong><?php echo esc_html($s[0]); ?></strong><span><?php echo esc_html($s[1]); ?></span></li><?php endforeach; ?>
+    <?php foreach ($stats as $s) : ?><li><strong<?php echo $s[0] !== 'GSA MAS' ? ' data-count="' . esc_attr($s[0]) . '"' : ''; ?>><?php echo esc_html($s[0]); ?></strong><span><?php echo esc_html($s[1]); ?></span></li><?php endforeach; ?>
   </ul></section>
 
   <section class="hm-intro" aria-labelledby="hm-intro-title">
     <div class="hm-intro-copy">
       <h2 id="hm-intro-title">YOUR BEST CHOICE. YOUR<br>COMPETITIVE CHOICE.</h2>
-      <p>Competitive Choice Inc. supports critical infrastructure through specialty distribution, essential supply-chain delivery, and recurring facility services. We provide specialty chemicals, electrical components, preventive maintenance products, construction supplies, and fire-suppression solutions that help operators maintain safety, compliance, and operational continuity. Serving vital sectors, including water, energy, healthcare, education, and disaster response, we combine national capabilities with responsive, personalized service.</p>
+      <p>Competitive Choice Inc. supports critical infrastructure through specialty distribution, essential supply-chain delivery, and recurring facility services.</p>
+      <p>We provide specialty chemicals, electrical components, preventive maintenance products, construction supplies, and fire-suppression solutions that help operators maintain safety, compliance, and operational continuity. Serving vital sectors, including water, energy, healthcare, education, and disaster response, we combine national capabilities with responsive, personalized service.</p>
       <blockquote>&ldquo;A woman-owned Houston company that started in specialty chemicals in 2003.&rdquo;</blockquote>
       <ul class="hm-certs" aria-label="Certifications"><?php foreach ($certs as $c) : ?><li><img src="<?php echo esc_url($hm('hm-cert-' . $c[0] . '.png')); ?>" alt="<?php echo esc_attr($c[1]); ?>" width="<?php echo (int) $c[2]; ?>" height="<?php echo (int) $c[3]; ?>" style="width:calc(var(--pt)*<?php echo round($c[2] / 12, 2); ?>)" loading="lazy" decoding="async"></li><?php endforeach; ?></ul>
     </div>

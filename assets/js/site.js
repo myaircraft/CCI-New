@@ -284,8 +284,73 @@
     });
   }
 
+
+  /* Home page: the hero title types itself in, and the proof numbers count up once they are on screen. */
+  function initHomeAnimations() {
+    var h1 = document.querySelector('.hm-page [data-typewriter]');
+    var still = reducedMotion.matches;
+    if (h1) {
+      var full = h1.textContent.replace(/\s+/g, ' ').trim();
+      h1.setAttribute('aria-label', full);
+      var chars = [];
+      (function wrap(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+          if (child.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            child.nodeValue.split('').forEach(function (ch) {
+              var s = document.createElement('span');
+              s.className = 'tw-ch'; s.setAttribute('aria-hidden', 'true'); s.textContent = ch;
+              frag.appendChild(s); chars.push(s);
+            });
+            node.replaceChild(frag, child);
+          } else if (child.nodeType === 1 && child.tagName !== 'BR') { wrap(child); }
+        });
+      })(h1);
+      h1.classList.add('is-ready');
+      if (still) { chars.forEach(function (c) { c.classList.add('is-on'); }); }
+      else {
+        var i = 0, caret = document.createElement('span');
+        caret.className = 'tw-caret'; caret.setAttribute('aria-hidden', 'true');
+        var step = function () {
+          if (i < chars.length) {
+            chars[i].classList.add('is-on'); chars[i].appendChild(caret); i++;
+            window.setTimeout(step, 42);
+          } else { window.setTimeout(function () { if (caret.parentNode) caret.parentNode.removeChild(caret); }, 1200); }
+        };
+        window.setTimeout(step, 350);
+      }
+    }
+    var nums = Array.prototype.slice.call(document.querySelectorAll('.hm-stats [data-count]'));
+    if (!nums.length) return;
+    var run = function (el) {
+      var text = el.getAttribute('data-count');
+      var parts = text.split(/(\d+)/);           // keeps symbols such as "%" and "/"
+      var targets = parts.map(function (p) { return /^\d+$/.test(p) ? parseInt(p, 10) : null; });
+      var paint = function (t) {
+        el.textContent = parts.map(function (p, k) { return targets[k] === null ? p : String(Math.round(targets[k] * t)); }).join('');
+      };
+      if (still) { paint(1); return; }
+      var t0 = null, dur = 1800;
+      paint(0);
+      var tick = function (now) {
+        if (t0 === null) t0 = now;
+        var p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+        paint(e);
+        if (p < 1) window.requestAnimationFrame(tick);
+      };
+      window.requestAnimationFrame(tick);
+    };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { io.unobserve(en.target); run(en.target); } });
+      }, { threshold: 0.6 });
+      nums.forEach(function (n) { io.observe(n); });
+    } else { nums.forEach(run); }
+  }
+
   initDemos();
   initVideos();
+  initHomeAnimations();
   initTypewriter();
   initUnderlines();
   initHeader();
