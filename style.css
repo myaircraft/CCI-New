@@ -1597,3 +1597,10 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 
 /* Contact Us page: every brand-blue element uses the brand navy instead of the light blue */
 .info-page.is-contact { --brand: #0D173A; }
+
+/* Contact page: smaller, light grey, italic privacy note */
+.contact-form-privacy, .contact-form-card .contact-form-privacy { margin: .75rem 0 0; font-size: .8125rem; font-style: italic; color: #8a909b; }
+
+/* Contact page: the band above the footer shows the whole photo, uncropped */
+.final-cta.is-photo-only, .final-cta.section-space.is-photo-only { min-height: 0; padding: 0; margin-top: 0; }
+.final-cta.is-photo-only .band-photo { position: static; display: block; width: 100%; height: auto; transform: none; animation: none; object-fit: contain; }
