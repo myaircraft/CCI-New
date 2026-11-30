@@ -1395,12 +1395,12 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .ws-card h3 { font: 700 calc(var(--pt) * 17.1)/.7 Rajdhani, Roboto, sans-serif; color: #231f20; letter-spacing: 0; }
 .ws-card p { margin-top: calc(var(--pt) * 1.6) !important; font: 400 calc(var(--pt) * 9)/1.06 Roboto, Arial, sans-serif; color: #555; }
 .ws-footprint { background: #fff; padding: calc(var(--pt) * 42) 0; }
-.ws-fp-box { position: relative; width: calc(var(--pt) * 648); height: calc(var(--pt) * 123); margin: 0 auto; border: 1px solid #cfd0d2; box-sizing: border-box; }
+.ws-fp-box { position: relative; width: calc(var(--pt) * 648); height: calc(var(--pt) * 148); margin: 0 auto; border: 1px solid #cfd0d2; box-sizing: border-box; }
 .ws-fp-copy { position: absolute; left: calc(var(--pt) * 40); top: calc(var(--pt) * 15); width: calc(var(--pt) * 340); }
 .ws-fp-label { display: inline-block; font: 700 calc(var(--pt) * 10.8)/1.2 Rajdhani, Roboto, sans-serif; color: #231f20; padding-bottom: calc(var(--pt) * 2); border-bottom: calc(var(--pt) * .8) solid var(--yellow); }
 .ws-fp-copy h2 { margin-top: calc(var(--pt) * 7) !important; font: 500 calc(var(--pt) * 19)/1.1 Roboto, Arial, sans-serif; color: #231f20; }
 .ws-fp-text { margin-top: calc(var(--pt) * 7) !important; font: 400 calc(var(--pt) * 10)/1.07 Roboto, Arial, sans-serif; color: #555; }
-.ws-fp-stat { position: absolute; right: calc(var(--pt) * 20); top: calc(var(--pt) * 17); width: calc(var(--pt) * 159); height: calc(var(--pt) * 88); background: var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ws-fp-stat { position: absolute; right: calc(var(--pt) * 20); top: calc(var(--pt) * 30); width: calc(var(--pt) * 159); height: calc(var(--pt) * 88); background: var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .ws-fp-stat strong { font: 700 calc(var(--pt) * 46.8)/1 Roboto, Arial, sans-serif; color: var(--yellow); }
 .ws-fp-stat span { margin-top: calc(var(--pt) * 4); font: 400 calc(var(--pt) * 14.5)/1 Roboto, Arial, sans-serif; color: #fff; }
 
@@ -1421,3 +1421,6 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 
 /* Who We Serve banner: same live-text header as the other pages */
 .ws-page .ws-banner .category-lead { margin-top: 1.4rem; }
+
+/* Closing call-to-action band above the footer: same navy layer as the home page closing band */
+.final-cta:not(.is-photo-only):before { background: rgba(13, 23, 58, .68); }
