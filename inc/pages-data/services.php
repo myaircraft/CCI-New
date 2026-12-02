@@ -50,7 +50,7 @@ return [
                 'title' => 'Who We Support', 'description' => 'Organizations that keep essential services running.',
                 'items' => [
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/equipment.png', 'title' => 'Facility operations teams', 'description' => 'Dependable fulfillment of routine maintenance orders and urgent needs, with the readiness to keep sites running.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'Public-sector buyers', 'description' => 'Compliance-minded procurement with contract support, organized records and clear visibility.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'Public-sector buyers', 'description' => 'Compliance-minded procurement with contract support, organized records and clear visibility.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/transformer.png', 'title' => 'Critical infrastructure operators', 'description' => 'A responsive partner for water, wastewater, utility and institutional facilities where downtime is costly.'],
                 ],
             ],
@@ -125,7 +125,7 @@ return [
                 'title' => 'Built for Fast-Moving<br>Projects', 'description' => 'Flexible support for teams with demanding schedules.',
                 'items' => [
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/equipment.png', 'title' => 'MEP contractors', 'description' => 'Staged materials and coordinated deliveries for mechanical, electrical and plumbing work.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'General contractors', 'description' => 'A reliable partner aligned with your milestones and communication needs.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'General contractors', 'description' => 'A reliable partner aligned with your milestones and communication needs.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/truck.png', 'title' => 'Phased and urgent work', 'description' => 'Staging for phased installation and expediting for urgent repairs.'],
                 ],
             ],
@@ -273,9 +273,9 @@ return [
                 'tagline' => 'Fresh Air. Better First Impressions. Fully Serviced.',
                 'title' => 'Where Air Scenting<br>Works Best', 'description' => 'High-traffic spaces that shape first impressions.',
                 'items' => [
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'Lobbies & executive suites', 'description' => 'A welcoming, consistent atmosphere that reinforces your brand.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'Lobbies & executive suites', 'description' => 'A welcoming, consistent atmosphere that reinforces your brand.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/cleaning.png', 'title' => 'Restrooms & breakrooms', 'description' => 'Fresh, clean air in the spaces visitors and staff notice most.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-plus.png', 'title' => 'Healthcare, education & government', 'description' => 'Light, allergy-tested fragrances suited to sensitive environments.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-plus.png', 'title' => 'Healthcare, education & government', 'description' => 'Light, allergy-tested fragrances suited to sensitive environments.'],
                 ],
             ],
             'process' => [
@@ -349,7 +349,7 @@ return [
                 'items' => [
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/school.png', 'title' => 'School districts', 'description' => 'Restrooms and shared spaces that stay fresh through the school day.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/waves.png', 'title' => 'City infrastructure', 'description' => 'Plants and utility spaces where odor complaints affect communities.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'Commercial facilities', 'description' => 'Public-facing spaces that benefit from fresh air and a welcoming scent.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'Commercial facilities', 'description' => 'Public-facing spaces that benefit from fresh air and a welcoming scent.'],
                 ],
             ],
             'process' => [
@@ -431,7 +431,7 @@ return [
                 'title' => 'Built Around<br>Your Workflow', 'description' => 'Programs customized to your protocols and performance goals.',
                 'items' => [
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/school.png', 'title' => 'School districts', 'description' => 'One point of contact for campuses reporting custodial and maintenance needs.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-plus.png', 'title' => 'Hospital systems', 'description' => 'Tracked requests with accountability across departments.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-plus.png', 'title' => 'Hospital systems', 'description' => 'Tracked requests with accountability across departments.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/transformer.png', 'title' => 'Public utilities', 'description' => 'Clear visibility into open issues and response times.'],
                 ],
             ],
@@ -503,8 +503,8 @@ return [
                 'tagline' => 'Right Products. Steady Supply. Documentation Ready.',
                 'title' => 'Where Our Chemical<br>Supply Program Fits', 'description' => 'Facilities that depend on consistent, compliant cleaning.',
                 'items' => [
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-plus.png', 'title' => 'Healthcare & education', 'description' => 'High-touch environments where cleaning standards and documentation matter.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'Government & municipal', 'description' => 'Multi-site buildings that need standard products and organized records.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-plus.png', 'title' => 'Healthcare & education', 'description' => 'High-touch environments where cleaning standards and documentation matter.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'Government & municipal', 'description' => 'Multi-site buildings that need standard products and organized records.'],
                     ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/icons/bed.png', 'title' => 'Commercial & hospitality', 'description' => 'Busy properties that need dependable supply and consistent results.'],
                 ],
             ],
@@ -578,9 +578,9 @@ return [
                 'tagline' => 'Accurate Dilution. Safer Handling. Less Waste.',
                 'title' => 'Where Dispensing<br>Systems Matter Most', 'description' => 'Facilities that clean at scale and need control.',
                 'items' => [
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-plus.png', 'title' => 'Healthcare & education', 'description' => 'Consistent disinfection and clear usage routines across many rooms.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-fork.png', 'title' => 'Kitchens & food service', 'description' => 'Reliable dilution for sanitizers and degreasers, with safer handling.'],
-                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/e:icon-building.png', 'title' => 'Government & commercial buildings', 'description' => 'Standard setups across janitorial closets and multiple sites.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-plus.png', 'title' => 'Healthcare & education', 'description' => 'Consistent disinfection and clear usage routines across many rooms.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-fork.png', 'title' => 'Kitchens & food service', 'description' => 'Reliable dilution for sanitizers and degreasers, with safer handling.'],
+                    ['icon_img' => 'wp-content/themes/competitive-choice/assets/images/enzyme/icon-building.png', 'title' => 'Government & commercial buildings', 'description' => 'Standard setups across janitorial closets and multiple sites.'],
                 ],
             ],
             'process' => [
