@@ -1613,3 +1613,6 @@ body .contact-submit.cc-b-primary:hover, body .contact-submit.cc-b-primary:focus
 .contact-submit:hover svg, .contact-submit:focus-visible svg { transform: translateX(5px); }
 .contact-submit:hover svg circle, .contact-submit:focus-visible svg circle { fill: transparent; }
 .contact-submit:hover svg path, .contact-submit:focus-visible svg path { stroke: #FFC200; }
+
+/* Services pages: the page content uses the brand navy wherever it used the light blue */
+body.is-services main { --brand: #0D173A; }

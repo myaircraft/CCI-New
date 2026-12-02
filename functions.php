@@ -188,3 +188,16 @@ function cc_fill_alt_text($html) {
 add_action('template_redirect', function () {
     if (!is_admin() && !wp_doing_ajax()) ob_start('cc_fill_alt_text');
 }, 0);
+
+/** Marks the Services hub and every page under it, so their light blue can be switched to the brand navy in CSS. */
+add_filter('body_class', function ($classes) {
+    if (!is_page()) return $classes;
+    $post = get_queried_object();
+    if (!$post) return $classes;
+    $in_services = $post->post_name === 'services' && (int) $post->post_parent === 0;
+    foreach (get_post_ancestors($post) as $anc) {
+        if (get_post_field('post_name', $anc) === 'services' && (int) get_post_field('post_parent', $anc) === 0) $in_services = true;
+    }
+    if ($in_services) $classes[] = 'is-services';
+    return $classes;
+});
