@@ -1455,8 +1455,8 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
 .ld-leader .ld-role + p { margin-top: calc(var(--pt) * 9); }
 .ld-leader p + p { margin-top: calc(var(--pt) * 5); }
 .ld-solutions { padding-bottom: calc(var(--pt) * 64); }
-.ld-page .ld-team { width: calc(var(--pt) * 968); margin: calc(var(--pt) * 49) auto 0; display: grid; grid-template-columns: repeat(6, 1fr); }
-.ld-team li { text-align: center; }
+.ld-page .ld-team { width: calc(var(--pt) * 968); margin: calc(var(--pt) * 49) auto 0; display: flex; flex-wrap: wrap; justify-content: center; }
+.ld-team li { width: calc(var(--pt) * 161.3); text-align: center; }
 .ld-team img { display: block; width: calc(var(--pt) * 114); height: calc(var(--pt) * 114); margin: 0 auto; border-radius: 50%; object-fit: cover; }
 .ld-team h3 { margin-top: calc(var(--pt) * 12); padding-bottom: calc(var(--pt) * 1); font: 700 calc(var(--pt) * 23.6)/1.19 Rajdhani, Roboto, sans-serif; color: #231f20; letter-spacing: 0; }
 .ld-team h3::after { content: ""; display: block; width: calc(var(--pt) * 55); height: calc(var(--pt) * 1); margin: 0 auto; background: var(--yellow); }
@@ -1474,10 +1474,10 @@ svg.lucide-arrow-right, svg.lucide-arrow-left, svg.lucide-arrow-up-right { borde
   .ld-tag { font-size: 16px; padding: 4px 16px; } .ld-ceo h2 { font-size: 32px; } .ld-ceo-copy p { font-size: 15.5px; line-height: 1.5; margin-top: 10px; } .ld-ceo-copy p + p { margin-top: 14px; }
   .ld-block { padding: 48px 16px 0; } .ld-label { font-size: 18px; gap: 10px; } .ld-label::before, .ld-label::after { width: 32px; } .ld-page .ld-sub { font-size: 20px; }
   .ld-leaders { width: 100%; grid-template-columns: 1fr; gap: 16px; margin-top: 24px; } .ld-leader { min-height: 0; gap: 16px; padding: 14px; } .ld-leader > img { width: 110px; height: 132px; } .ld-leader h3 { font-size: 22px; } .ld-leader .ld-role { font-size: 14px; } .ld-leader p { font-size: 14px; line-height: 1.45; }
-  .ld-solutions { padding-bottom: 48px; } .ld-team { width: 100%; grid-template-columns: repeat(2, 1fr); gap: 28px 12px; margin-top: 28px; } .ld-team img { width: 104px; height: 104px; } .ld-team h3 { font-size: 22px; margin-top: 10px; } .ld-team h3::after { width: 50px; } .ld-team p { font-size: 14px; max-width: none; margin-top: 8px; }
+  .ld-solutions { padding-bottom: 48px; } .ld-team { width: 100%; gap: 28px 0; margin-top: 28px; } .ld-team li { width: 50%; } .ld-team img { width: 104px; height: 104px; } .ld-team h3 { font-size: 22px; margin-top: 10px; } .ld-team h3::after { width: 50px; } .ld-team p { font-size: 14px; max-width: none; margin-top: 8px; }
   .ld-story { padding: 36px 16px 48px; } .ld-story h2 { font-size: 32px; } .ld-story figure { width: 100%; margin-top: 24px; }
 }
-@media (min-width: 600px) and (max-width: 900px) { .ld-team { grid-template-columns: repeat(3, 1fr); } .ld-leaders { grid-template-columns: 1fr; } }
+@media (min-width: 600px) and (max-width: 900px) { .ld-team li { width: 33.33%; } .ld-leaders { grid-template-columns: 1fr; } }
 
 /* ===== Fire Suppression page, built to the supplied FCL-X design (--pt = one point of the 864pt-wide design) ===== */
 .fx-page { --pt: calc(min(100vw, 2000px) / 864); --navy: #151C33; --yellow: #F9BB0C; --grey: #F5F5F6; overflow-x: clip; font-family: Roboto, Arial, sans-serif; color: #231f20; }

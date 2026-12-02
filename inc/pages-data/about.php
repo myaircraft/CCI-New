@@ -162,7 +162,6 @@ return [
                 ['name' => 'ANDRE', 'role' => 'Marketing Manager & Sales Representative', 'image' => $ld('ld-andre.jpg')],
                 ['name' => 'DEBRA', 'role' => 'AP/AR Clerk', 'image' => $ld('ld-debra.jpg')],
                 ['name' => 'UGO', 'role' => 'Full Stack Developer & NetSuite Engineer', 'image' => $ld('ld-ugo.jpg')],
-                ['name' => 'MIGUEL', 'role' => 'Warehouse Manager', 'image' => $ld('ld-miguel.jpg')],
             ]],
             'story' => ['title' => 'OUR STORY', 'video' => 'wp-content/themes/competitive-choice/assets/video/cci-cartoon.mp4', 'video_label' => 'The Competitive Choice story, animated'],
         ],
