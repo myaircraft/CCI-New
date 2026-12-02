@@ -46,7 +46,7 @@ get_header();
     <p class="ld-label"><span><?php cc_page_e('team.label'); ?></span></p>
     <h2 id="ld-team-title" class="ld-sub"><?php cc_page_e('team.title'); ?></h2>
     <ul class="ld-team"><?php foreach (cc_page_list('team.items') as $m) : ?>
-      <li><img src="<?php echo esc_url(cc_img($m['image'] ?? '')); ?>" alt="<?php echo esc_attr(($m['name'] ?? '') . ', ' . ($m['role'] ?? '')); ?>" width="228" height="228" loading="lazy" decoding="async"><h3><?php echo esc_html($m['name'] ?? ''); ?></h3><p><?php echo esc_html($m['role'] ?? ''); ?></p></li>
+      <li><img src="<?php echo esc_url(cc_img($m['image'] ?? '')); ?>" alt="<?php echo esc_attr(trim(($m['name'] ?? '') . (!empty($m['role']) ? ', ' . $m['role'] : ''))); ?>" width="228" height="228" loading="lazy" decoding="async"><h3><?php echo esc_html($m['name'] ?? ''); ?></h3><?php if (!empty($m['role'])) : ?><p><?php echo esc_html($m['role']); ?></p><?php endif; ?></li>
     <?php endforeach; ?></ul>
   </section>
 
