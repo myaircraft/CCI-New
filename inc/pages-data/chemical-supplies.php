@@ -101,7 +101,7 @@ $ez_make = function ($slug, $order, $folder, $d) use ($ico, $enz) {
 $q_quote = ['How do I request a quote?', 'Send your product list with quantities, facility type and delivery location. Availability and delivery timing are confirmed during quotation.'];
 $proc_text = fn($a, $b, $c) => [['Tell Us About Your ' . $a, $b], ['We Recommend Products', $c], ['Receive Your Quote', 'Clear pricing for products and any equipment, with safety information included.'], ['Ongoing Replenishment', 'We deliver on a schedule that follows your usage so supplies never run out.']];
 $ez_pages = [];
-$ez_pages['custodial-janitorial-sanitation'] = $ez_make('custodial-janitorial-sanitation', 19, 'clean', [
+$ez_pages['cleaning-sanitation-supplies'] = $ez_make('cleaning-sanitation-supplies', 19, 'clean', [
     'title' => 'Cleaning & Sanitation', 'seo_title' => 'Cleaning & Sanitation Supplies',
     'seo' => 'Cleaners, disinfectants, floor care, paper goods, soaps, tools and dispensing systems for hospitals, schools and government buildings. Request a quote.', 'og' => 'Jan/San products for high-traffic, high-compliance facilities.',
     'hero_alt' => 'Bright hospital corridor with a polished floor', 'banner' => 'Cleaning & Sanitation<br>Supplies', 'lead' => 'Janitorial and sanitation products built for<br>high-traffic, high-compliance settings.',
@@ -357,7 +357,7 @@ $hvac_def = [
 
 return [
     'enzyme-treatment-maintainers' => $enz_def,
-    'custodial-janitorial-sanitation' => $ez_pages['custodial-janitorial-sanitation'],
+    'cleaning-sanitation-supplies' => $ez_pages['cleaning-sanitation-supplies'],
 
     'drain-wastewater-maintenance' => $drain_def,
 

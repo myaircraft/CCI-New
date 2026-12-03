@@ -238,7 +238,7 @@ return [
             'related' => ['title' => 'Related industries and pages', 'links' => [
                 ['label' => 'Odor Control', 'link' => '/services/odor-control/'],
                 ['label' => 'Work Order Request and Call Center Service', 'link' => '/services/work-order-request-call-center/'],
-                ['label' => 'Custodial, Janitorial & Sanitation', 'link' => '/supplies/custodial-janitorial-sanitation/'],
+                ['label' => 'Cleaning & Sanitation Supplies', 'link' => '/supplies/cleaning-sanitation-supplies/'],
                 ['label' => 'All Industries', 'link' => 'link:industries'],
             ]],
         ],

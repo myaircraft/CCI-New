@@ -37,7 +37,7 @@ return [
         ['We recommend and source', 'We select products that meet your standards and confirm sizes, ratings and availability.'],
         ['Receive your quote', 'You get itemized pricing with confirmed delivery timing.'],
         ['Delivery and repeat ordering', 'We ship to your location and can set up recurring orders for consumables and refills.']),
-    'custodial-janitorial-sanitation' => $p('Designed for facilities that must stay clean, stocked and inspection-ready.',
+    'cleaning-sanitation-supplies' => $p('Designed for facilities that must stay clean, stocked and inspection-ready.',
         ['Tell us about your facility', 'Share the building type, square footage, restroom counts and the products or standards you use today.'],
         ['We build your product list', 'We recommend cleaners, disinfectants, paper goods and dispensers sized to your traffic and budget.'],
         ['Review your quote', 'Pricing and availability are clear, and we can align with the cooperative contracts you buy under.'],
