@@ -201,3 +201,10 @@ add_filter('body_class', function ($classes) {
     if ($in_services) $classes[] = 'is-services';
     return $classes;
 });
+
+/** Old page addresses that were renamed, sent permanently to their new address. */
+add_action('template_redirect', function () {
+    $moved = ['/supplies/custodial-janitorial-sanitation' => '/supplies/cleaning-sanitation-supplies/'];
+    $path = untrailingslashit(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '');
+    if (isset($moved[$path])) { wp_safe_redirect(home_url($moved[$path]), 301); exit; }
+}, 1);
