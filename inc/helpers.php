@@ -11,8 +11,16 @@ if (!defined('ABSPATH')) exit;
  */
 function cc_img($file) {
     if (preg_match('#^https?://#i', $file)) return $file;
-    if (strpos($file, '/') !== false) return home_url('/' . ltrim($file, '/'));
-    return get_template_directory_uri() . '/assets/images/' . $file;
+    if (strpos($file, '/') !== false) {
+        $url = home_url('/' . ltrim($file, '/'));
+        $path = ABSPATH . ltrim($file, '/');
+    } else {
+        $url = get_template_directory_uri() . '/assets/images/' . $file;
+        $path = get_template_directory() . '/assets/images/' . $file;
+    }
+    // A replaced picture keeps its file name, so the file's saved time is added to stop browsers showing the old copy.
+    $time = is_file($path) ? filemtime($path) : 0;
+    return $time ? $url . '?v=' . $time : $url;
 }
 
 /** Escaped heading text where {{words}} are marked with a yellow underline. */
